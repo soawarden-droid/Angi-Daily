@@ -56,6 +56,18 @@ function firstSentence(text) {
   return (match ? match[0] : clean.slice(0, 240)).trim();
 }
 
+function normalizeImage(raw='') {
+  let image = decode(raw).replace(/&amp;/g,'&');
+  if (!image.startsWith('http')) return '';
+  if (/tracking|pixel|spacer|1x1/i.test(image)) return '';
+  // NPR serves huge originals (1920-6000px) that time out on slow mobile data.
+  image = image.replace(/crop\/\d+x\d+\+\d+\+\d+\/resize\/\d+x\d+!/, 'crop/1200x675+0+0/resize/800x450!');
+  image = image.replace(/quality\/\d+/, 'quality/70');
+  // WIRED master images are also very large; ask CDN for a phone-size copy.
+  image = image.replace('/master/pass/', '/w_800,c_limit/');
+  return image;
+}
+
 function parseFeed(xml, source) {
   const blocks = xml.match(/<(?:item|entry)\b[\s\S]*?<\/(?:item|entry)>/gi) || [];
   return blocks.slice(0, 14).map((block) => {
@@ -78,7 +90,7 @@ function parseFeed(xml, source) {
       source: source.name,
       category: source.category,
       url,
-      image: image.startsWith('http') ? image : '',
+      image: normalizeImage(image),
       publishedAt: Number.isFinite(published) ? new Date(published).toISOString() : new Date().toISOString()
     };
   }).filter((item) => item.title && item.url.startsWith('http')
