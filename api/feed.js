@@ -91,7 +91,7 @@ async function fetchSource(source) {
   try {
     const response = await fetch(source.url, {
       signal: controller.signal,
-      headers: { 'user-agent': 'NG-Daily/1.0 (+https://ng-daily.vercel.app)' }
+      headers: { 'user-agent': 'Angi-Daily/1.0' }
     });
     if (!response.ok) return { source: source.name, ok: false, items: [] };
     const xml = await response.text();
@@ -136,7 +136,7 @@ export default async function handler(req, res) {
 
   res.setHeader('Cache-Control', 's-maxage=300, stale-while-revalidate=900');
   res.status(200).json({
-    app: 'NG',
+    app: 'Angi',
     category: requested,
     updatedAt: new Date().toISOString(),
     sourcesOk: results.filter((r) => r.ok).map((r) => r.source),
