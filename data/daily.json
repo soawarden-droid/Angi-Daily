@@ -1,1 +1,75 @@
-{"date":"2026-12-15","items":[{"body":["Santiago is old. For many days, he catches no fish. People think his luck is finished, but he still goes to sea before the sun rises.","Far from land, a huge marlin takes his line. The fish pulls the small boat for days. Santiago's hands bleed. His body is tired. Still, he speaks to the fish with respect, like a brother and an enemy at the same time.","At last, he kills the marlin and ties it to the boat. Then sharks come. He fights them with everything left in his hands. By morning, only bones remain.","He returns with no fish to sell. But he returns with proof that a person can lose the prize and still keep dignity. A human can be destroyed, but not defeated."],"category":"Novel","id":"novel-old-man-sea","minutes":8,"note":"Angi, some people carry their whole sea quietly, and still come home with clean hands.","subtitle":"Ernest Hemingway · story of patience and dignity","summary":"An old fisherman goes far into the sea alone. He fights a great fish for days. Sharks take the fish, but they do not take his courage.","title":"The Old Man and the Sea"},{"body":["A whale's body makes heat when it swims, eats, and lives. In cold water, keeping heat is useful. In warm water, too much heat can become a problem.","Scientists studied how blood moves near the whale's body surface and fins. These areas can work like radiators in a car: warm blood comes close to cool water, and heat leaves the body.","Benefit: this helps scientists understand whale health as oceans become warmer. Limit: it does not mean whales are safe from climate change. Food, noise, ships, and warm seas still put them in danger.","Use it simply: when you read animal news, ask two questions. What did scientists really measure? What danger is still not solved?"],"category":"Science","id":"science-whales-heat","minutes":4,"note":"Angie, even the largest heart in the sea must learn where to put its heat.","subtitle":"New research · Nature, 11 Dec 2026","summary":"Humpback whales are huge and warm-blooded. New research helps explain how their bodies release extra heat in the ocean.","title":"How humpback whales beat the heat"},{"body":["Researchers studied health data from more than one hundred thousand adults. People who sometimes moved hard for short moments had better brain-health signs than people who almost never did.","Hard movement can mean fast stairs, fast walking uphill, or running for a short time. The heart beats faster. Blood moves stronger. The brain may receive better blood flow.","Benefit: a person does not always need one long exercise session. Small hard moments may matter. Limit: a study link is not proof for every person. Heart problems, pain, pregnancy, and some medicines need a doctor's advice first.","Safe use: start gentle. If a doctor says hard exercise is safe for you, add short faster moments slowly. Stop if there is chest pain, strong dizziness, or unusual breathlessness."],"category":"Medical","id":"medical-two-minutes","minutes":4,"note":"Angi, sometimes two honest minutes can wake a whole tired mind.","subtitle":"Large health study · reported 9 Dec 2026","summary":"A very large study linked short bursts of hard movement with better brain health. It is education, not medical advice.","title":"Two hard minutes and the brain"},{"body":["Many people stay busy all day but finish little. Messages, videos, and small tasks break the mind into pieces.","Deep work protects one clear block of time. Choose one important task. Put the phone away. Work until the block ends. Rest after, without guilt.","Benefit: skill grows faster, and hard work becomes finished work. Limit: deep work is not magic. Sleep, health, family needs, and clear goals still matter.","Use it today: pick one task. Set twenty-five minutes. Close every other door. When time ends, write the next tiny step."],"category":"Improvement","id":"improvement-deep-work","minutes":4,"subtitle":"Cal Newport · focus in a noisy world","summary":"Deep work means one hard task, full attention, no phone, no switching. Small deep hours can beat a full busy day.","title":"Deep Work"}],"label":"Latest daily reading edition · 15 Dec 2026"}
+{
+  "date": "2026-12-16",
+  "label": "Latest daily reading edition · 16 Dec 2026",
+  "items": [
+    {
+      "id": "novel-book-thief",
+      "category": "Novel",
+      "title": "The Book Thief",
+      "subtitle": "Markus Zusak · a girl, stolen books, and Death watching",
+      "summary": "In Nazi Germany, a girl who cannot read steals books, learns words in a cold basement, and helps hide a Jewish man. Words become her shelter.",
+      "body": [
+        "This story is told by Death. Death is not a monster here. Death is tired. In the Second World War, Death carried too many souls, and saw too much smoke and grief. But one small girl stayed in Death's memory. Her name was Liesel Meminger. Each time Death saw her, she was holding a book.",
+        "Liesel was nine when her little brother Werner died on a train in the snow. Beside his grave, she found a black book in the snow and hid it in her coat. She could not read one word. Still, she would not let it go. It was the last thing from the day her brother died.",
+        "She went to live with foster parents on Himmel Street. Hans was quiet and kind. Rosa shouted at everyone, but she fed people and loved in a rough way. Every night Liesel woke from bad dreams. Every night Hans sat beside her. When he found her stolen book, he did not punish her. In the cold hours after midnight, he taught her to read, letter by letter, and painted words on the basement wall.",
+        "Her best friend was Rudy, a boy with lemon-yellow hair who always asked for a kiss and always heard no. When the Nazis burned banned books in a great fire, Liesel pulled a smoking book from the ashes. Later she stole books, one by one, from the mayor's library window. The mayor's wife knew, and left the window open.",
+        "Then a Jewish man named Max came to their door at night. Years before, Max's father had saved Hans's life. Hans had promised help. So the family hid Max in their basement. If he was found, all of them would be killed. Liesel told Max about the sky, brought him snow at Christmas, read to him when he was ill, and kept his secret with her whole heart. Max painted over Hitler's book and wrote her stories about a girl who planted words like seeds.",
+        "When bombs fell, Liesel read aloud in the shelter, and frightened people became quiet. But war took the street in the end. On one terrible night, Himmel Street was destroyed while people slept. Liesel lived only because she was in the basement, writing her own book. Hans, Rosa, and Rudy were gone. She kissed Rudy at last, too late.",
+        "After the war, Max walked in alive. Liesel grew old far away, carrying all of them inside her. Death kept her lost book for her whole life. Words can build a fire, or hide a man. They cannot stop a bomb. But they can decide what a person is, before and after the bomb falls."
+      ],
+      "note": "Angi, Hans gave Liesel no grand gift. He only sat beside her in the cold until the words opened. Some love is that quiet.",
+      "minutes": 6
+    },
+    {
+      "id": "science-toba-sleeping-giant",
+      "category": "Science",
+      "title": "The sleeping giant under the lake",
+      "subtitle": "New research · Science, 3 Dec 2026",
+      "summary": "Under calm Lake Toba in Indonesia, scientists measured melted rock left from Earth's biggest eruption in 2.5 million years. It is a map, not a warning.",
+      "body": [
+        "About 74,000 years ago, a volcano called Toba exploded in Indonesia. It was the largest eruption on Earth in 2.5 million years. It left a huge hollow in the ground. Water slowly filled it. Today it is Lake Toba, calm and beautiful, about 100 kilometres long. People live, fish, and farm beside it.",
+        "Scientists asked a quiet question: how much melted rock is still under the lake? Magma means melted rock under the ground. No one can drill that deep to look. So the team listened. The Earth always hums with tiny vibrations from oceans, wind, and the planet itself. Instruments recorded that hum, and computer models turned it into a picture of the deep ground. The study was published in Science on 3 December 2026.",
+        "Under the northern edge of the lake, 13 to 16 kilometres down, they found about 180 cubic kilometres of magma, spread in flat sheets between old rock. About two thirds is melted enough to move if a path opened. That sounds huge, but it is only about one thirtieth of what Toba threw out long ago. The giant is not what it was. But it is not empty, and it is not cold.",
+        "Benefit: the real gift is the method. Before, scientists could hear vibrations and guess. Now they can measure melted rock, heat, and chemistry, with honest uncertainty. The same method can help map other volcanoes where many people live, so decisions can be earlier and calmer.",
+        "NOT benefit: this is not a warning. The study does not say Toba will erupt, and it does not say when. Melted rock under a volcano is normal. Many volcanoes hold it for thousands of years and never erupt. The numbers are careful estimates, not direct measurements.",
+        "Use it simply: when a scary headline comes, ask one question. Is this a map, or a forecast? A map says what is there. A forecast says what will happen. This study is a beautiful map, made by listening to the quiet hum of the Earth."
+      ],
+      "note": "Angie, they found the fire by listening, not by digging. Some true things are like that. They only come when we become quiet enough.",
+      "minutes": 4
+    },
+    {
+      "id": "medical-editing-the-blood",
+      "category": "Medical",
+      "title": "Editing the blood, healing the pain",
+      "subtitle": "Final trial results · Nature Medicine, 15 Dec 2026",
+      "summary": "A gene-editing treatment helped people with severe sickle cell disease live years without terrible pain crises. Education only, not medical advice.",
+      "body": [
+        "Sickle cell disease is a condition a person is born with. Healthy red blood cells are soft and round. They carry oxygen around the body. In this disease, many cells become hard and curved, like a crescent moon. They get stuck in small blood vessels. Blood cannot pass. The result is sudden, severe pain, and over years it can damage the lungs, kidneys, and brain.",
+        "On 15 December 2026, Nature Medicine published final results for a treatment called exa-cel. It uses CRISPR, a tool that can edit DNA, the instruction book inside our cells. Doctors take the patient's own blood-forming cells, edit one small switch so the cells make a healthy form of haemoglobin again, then give the cells back. Haemoglobin is the protein that carries oxygen. Because the cells are the patient's own, no donor is needed.",
+        "Forty-six people aged 12 to 35 were treated. Before, they had more than four severe pain crises a year on average. After treatment, every one of the 45 people who could be fully checked went at least 12 months with no severe crisis. The average crisis-free time was 3.9 years. Some were followed for up to 7 years, and the edited cells kept working.",
+        "Benefit: a year without sudden pain is not small. It can mean school finished, work kept, and sleep without fear. This is strong proof that editing a person's own cells can treat a serious inherited disease in real lives, not only in theory.",
+        "NOT benefit: the treatment is heavy. Strong chemotherapy is needed first. All 46 people had at least one severe side effect, like fever with low infection-fighting cells or mouth sores. There is a risk to fertility, the ability to have children later. The trial was small, with no comparison group. The treatment is complex and very expensive, so today it reaches only a few people. That gap is real.",
+        "Use it simply: if sickle cell disease touches your family, the calm step is to talk with a blood specialist about treatments where you live, including older available ones. No one should wait in pain for a future treatment while help exists today."
+      ],
+      "note": "Angi, somewhere tonight a young person who grew up fearing the next wave of pain is sleeping through the whole night.",
+      "minutes": 5
+    },
+    {
+      "id": "improvement-mans-search-for-meaning",
+      "category": "Improvement",
+      "title": "Man's Search for Meaning",
+      "subtitle": "Viktor E. Frankl · why a person keeps living",
+      "summary": "A doctor who survived the Nazi camps wrote that the deepest human drive is meaning: a why to live that is bigger than comfort.",
+      "body": [
+        "Viktor Frankl was a doctor of the mind in Vienna. Because he was Jewish, the Nazis took him to concentration camps, where millions were starved, worked to death, and murdered. He lost his wife, his parents, and almost everything he owned. For three years he lived on watery soup and a small piece of bread, never knowing if the next day would bring death.",
+        "He survived, and asked one question for the rest of his life: why did some prisoners keep inner strength, while others gave up quickly? His answer became this book, written in nine days after his release. The prisoners who lasted longest were not always the strongest. They still had a why: a child to see again, a piece of work only they could finish, a promise to keep.",
+        "Frankl taught that life is not mainly about pleasure or power. The deepest drive is meaning. Meaning is not a grand idea in the sky. Life asks each person a question in each situation, and we answer with our actions. A person who has a why to live can bear almost any how.",
+        "His most loved idea is the last freedom. Guards controlled food, work, sleep, and bodies. They could not fully control the inner life. Between what happens to us and how we respond, there is a small space. In that space live freedom and dignity. Meaning comes through work, through love, and, when suffering cannot be avoided, through the attitude we choose inside it.",
+        "Benefit: this helps in empty, comfortable lives too. A person can have money and safety and still feel a quiet emptiness. Frankl's cure is responsibility: find the task, person, or cause waiting for you, and answer it.",
+        "NOT benefit: meaning is not magic, and suffering is not good by itself. If pain can be removed, remove it. Meaning does not replace medicine, safety, justice, or help from others. Many good people with strong meaning still died. This book is a lamp, not a law. Do not use it to judge anyone's darkness.",
+        "Use it today: write your why in one true sentence. The person, work, or promise that makes hard days bearable. Keep it where you will see it on the worst morning. Then answer one small question life is asking you this week."
+      ],
+      "minutes": 5
+    }
+  ]
+}
