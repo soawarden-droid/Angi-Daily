@@ -1,4 +1,4 @@
-const CACHE = 'ng-v1';
+const CACHE = 'angi-v1';
 const CORE = ['/', '/index.html', '/manifest.webmanifest', '/data/daily.json', '/assets/icon-192.png', '/assets/icon-512.png'];
 self.addEventListener('install', (event) => {
   event.waitUntil(caches.open(CACHE).then((cache) => cache.addAll(CORE)).then(() => self.skipWaiting()));

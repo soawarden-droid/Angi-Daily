@@ -1,4 +1,4 @@
-# NG — Daily World in Simple English
+# Angi — Daily World in Simple English
 
 Live mobile web app: world news, AI, technology, science, medical, money, culture, novel, and self-improvement.
 
