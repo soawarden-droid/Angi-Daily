@@ -65,7 +65,7 @@ function normalizeImage(raw='') {
   image = image.replace(/quality\/\d+/, 'quality/70');
   // WIRED master images are also very large; ask CDN for a phone-size copy.
   image = image.replace('/master/pass/', '/w_800,c_limit/');
-  return image;
+  return '/api/img?url=' + encodeURIComponent(image);
 }
 
 function parseFeed(xml, source) {
@@ -95,6 +95,32 @@ function parseFeed(xml, source) {
     };
   }).filter((item) => item.title && item.url.startsWith('http')
     && !/\b(promo code|coupon|discount code|% off|best deals?|gift guide)\b/i.test(item.title));
+}
+
+async function ogImage(url) {
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), 4500);
+  try {
+    const r = await fetch(url, { signal: controller.signal, headers: { 'user-agent': 'Mozilla/5.0 Angi-Daily/1.0' } });
+    if (!r.ok) return '';
+    const html = (await r.text()).slice(0, 250000);
+    const m = html.match(/<meta[^>]+(?:property|name)=["'](?:og:image|twitter:image)["'][^>]+content=["']([^"']+)["']/i)
+      || html.match(/<meta[^>]+content=["']([^"']+)["'][^>]+(?:property|name)=["'](?:og:image|twitter:image)["']/i);
+    return m ? normalizeImage(m[1]) : '';
+  } catch { return ''; } finally { clearTimeout(timer); }
+}
+
+async function fillMissingImages(items) {
+  const missing = items.filter((i) => !i.image).slice(0, 36);
+  let next = 0;
+  async function worker() {
+    while (next < missing.length) {
+      const item = missing[next++];
+      item.image = await ogImage(item.url);
+    }
+  }
+  await Promise.all(Array.from({ length: 8 }, worker));
+  return items;
 }
 
 async function fetchSource(source) {
@@ -146,6 +172,7 @@ export default async function handler(req, res) {
     if (!added) break;
   }
 
+  await fillMissingImages(items);
   res.setHeader('Cache-Control', 's-maxage=300, stale-while-revalidate=900');
   res.status(200).json({
     app: 'Angi',
