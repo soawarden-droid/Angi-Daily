@@ -1,73 +1,72 @@
 {
-  "date": "2026-12-17",
-  "label": "Latest daily reading edition · 17 Dec 2026",
+  "date": "2026-12-18",
+  "label": "Latest daily reading edition · 18 Dec 2026",
   "items": [
     {
-      "id": "novel-the-idiot",
+      "id": "novel-demons",
       "category": "Novel",
-      "title": "The Idiot",
-      "subtitle": "Fyodor Dostoevsky · a wholly good man in a city of money and pride",
-      "summary": "Prince Myshkin returns home honest and gentle. Everyone calls him a fool. His goodness shows how dark the clever world around him is.",
+      "title": "Demons",
+      "subtitle": "Fyodor Dostoevsky · how an idea can possess a whole town",
+      "summary": "A quiet Russian town fills with fine words and empty hearts. One smiling man turns gossip into fire and murder.",
       "body": [
-        "On a cold, wet morning, a train came into St Petersburg. In it sat Prince Lev Myshkin, thin and poor, holding only a small cloth bundle. He was coming home after four years in Switzerland. He had epilepsy, a sickness of the brain that can make a person fall and shake. As a child it made him slow, and people called him an idiot. A kind doctor helped his mind open, like curtains pulled back in a dark room.",
-        "Beside him sat Rogozhin, a rich merchant's son with burning eyes. He spoke of Nastasya Filippovna, the most beautiful woman in the city, with love and hate together. The prince listened without judging. People told him their secrets the way tired travellers sit beside a quiet well.",
-        "Nastasya had been an orphan. A rich man, Totsky, raised her like a jewel, then ruined her youth. Now he offered money to any man who would marry her and set him free. At her birthday party, Rogozhin threw one hundred thousand roubles on the table. Nastasya threw the money into the fire and told the men to pull it out with bare hands. She showed each man the price of his soul.",
-        "Before that, the prince had told her, in front of everyone, that she was not to blame, and that he would marry her himself. The room laughed. For one moment she almost believed him. Then she ran with Rogozhin, because she could not believe she deserved a clean hand.",
-        "Later the prince grew close to Aglaya, a proud, laughing young woman who saw he was the only truly honest person she knew. He loved Aglaya as a man loves a woman. He loved Nastasya with pity so deep it was almost love. He could not abandon a suffering soul, and he could not lie to a proud one. When Aglaya made him choose, his pity moved first. She walked out, and that door closed forever.",
-        "On his wedding day with Nastasya, she saw Rogozhin in the crowd and ran to him. That night Rogozhin killed her with a knife. The prince stayed all night beside them, stroking the murderer's head like a child. In the morning his mind had gone back into darkness. He saved no one. But for a little while, his light showed how dark the house was."
+        "In a small Russian town lived Stepan Trofimovich, an old teacher full of beautiful words about freedom. A rich widow kept him like a decoration. He had one son, Pyotr, whom he had hardly raised. He had also taught Nikolai Stavrogin, the widow's son, filling the boy's head with great ideas, but giving him no roots and no steady love.",
+        "Stavrogin grew up tall, beautiful, and rich, with a face like a perfect mask. Women loved him; men feared him. But inside he felt almost nothing. He believed neither in God nor in evil. He was bored by everything, and a man who feels nothing will try anything to feel something. In secret he had married Marya, a poor, lame, half-mad woman, on a drunken bet, then hidden the marriage like a shameful joke.",
+        "Two young men had learned ideas from him. Shatov believed in God and Russia with his whole heart. Kirillov believed the opposite: if there is no God, man must become god himself. Stavrogin believed in neither. That is the horror of the book: an empty man can set other souls on fire, then walk away cold.",
+        "Then Pyotr arrived: small, quick, always smiling. He flattered everyone and collected secrets. He told young radicals he led a great secret network across Russia. Most of it was lies, but lies told with confidence can move real people. Pyotr wanted chaos first — scandal, fire, fear — then power. He begged Stavrogin to be the movement's face. Stavrogin neither led nor clearly refused. His silence was an open door.",
+        "The town began to crack. A public festival became a scandal. That night fire broke out across the river, and Marya and her brother were found murdered. Stavrogin had not ordered it with clear words, but he had wished to be free of her, and had not stopped it. Liza, who had run toward his darkness as if it were depth, saw nothing inside him, and was killed by the angry crowd near the fire.",
+        "Pyotr wanted one murder to bind his five men together forever. He chose Shatov, who had left the group. That evening Shatov's wife came home after long absence, sick and about to give birth. He received her with joy and wept over the newborn child. For one hour his poor room was full of light. Then a message called him to the park at night, and Pyotr and the five killed him.",
+        "Then everything fell apart. Kirillov's death was stolen and used as a false confession. Pyotr slipped away by train; his great network was mostly invention. Old Stepan left on foot like a pilgrim, read the Gospel story of demons cast into swine, and understood what had entered his town. He died asking forgiveness. Stavrogin, tired of everything, ended his own life. Fine words, boredom, and weak hearts had opened the door to murder."
       ],
-      "note": "Angi, the prince never asked what a person was worth. He only asked where it hurt.",
+      "note": "Angi, the demons here wore no horns. They were only words that entered empty places.",
       "minutes": 5
     },
     {
-      "id": "science-the-oceans-glint",
+      "id": "science-the-oceans-secret-staircase",
       "category": "Science",
-      "title": "The Ocean's Glint",
+      "title": "The Ocean's Secret Staircase",
       "subtitle": "New research · Nature, 16 Dec 2026",
-      "summary": "Scientists looked at Earth from millions of kilometres away, the way we look at far planets. Our oceans shone back. That shine may one day reveal seas on other worlds.",
+      "summary": "Deep Atlantic water was supposed to sleep for centuries. A thirty-year tracer shows some of it climbed two kilometres by a hidden road.",
       "body": [
-        "Astronomers have found thousands of exoplanets. An exoplanet is a planet that circles a star other than our Sun. But finding a planet is not the same as knowing if anyone could live there. The big question is simple: does it have liquid water on its surface, like our oceans?",
-        "From so far away, a planet is only a tiny point of light. You cannot see its seas. You can only study its spectrum, which means its light spread into colours, like a rainbow. Hidden in those colours are clues about air, clouds, and water.",
-        "So a team led by Amy Simon asked a clever question: what does Earth itself look like, seen as a faraway exoplanet? They used NASA's APEX spacecraft, which watched Earth from 3 million to 17 million kilometres away, every two hours across a full day, as continents and oceans turned in and out of view. The study was published in Nature on 16 December 2026.",
-        "They found a beautiful extra. In infrared light, colours our eyes cannot see, Earth became more reflective. Reflective means it bounced more light back. The cause is ocean glint: sunlight sparkling off the sea, the way sun shines on water at evening. From millions of kilometres away, all our oceans together still make that sparkle, and it leaves a clear mark in the light.",
-        "Benefit: when future telescopes see this same glint on a distant rocky planet, it will be strong evidence of liquid on its surface, most likely an ocean. Water does not prove life. But everywhere we know, life needs it.",
-        "NOT benefit: this study did not find an ocean on another planet. It studied Earth, the one ocean we already know. Clouds, seasons, and viewing angle can change the signal, and ice or smooth rock might imitate part of the shine. This is a map of what to look for, not a second Earth.",
-        "Use it simply: tonight, look up for one minute. Somewhere, perhaps, an ocean is catching its sun's light exactly as ours does. Seen from far away, Earth is not borders and noise. It is one pale point, shining with water."
+        "Deep under the Atlantic Ocean, between Brazil and Angola, the water is cold, dark, and very old. For a long time, scientists believed this deep water stayed down for many centuries before slowly rising to the surface. That mattered, because the deep ocean is like a great cold storage room. It holds huge amounts of heat and carbon. Carbon is the element in smoke and breath that, in excess in the air, warms the Earth. If the storage room is sealed for centuries, the surface world is protected for a long time.",
+        "In 1996, scientists released 115 kilograms of a harmless tracer about four kilometres under the surface, in the Brazil Basin. A tracer is like coloured dye in water: it lets you follow where the water travels. For thirty years, ships returned and measured where the tracer had gone.",
+        "On 16 December 2026, Marie-José Messias and Herlé Mercier reported in Nature what they found. Some of that tagged deep water had risen by about two kilometres. It had found a shortcut. Rough, broken ground on the ocean floor, a crack in the Mid-Atlantic Ridge called the Rio de Janeiro Fracture Zone, stirs and mixes the water. A fracture zone is a long crack and rough ground in the ocean floor. There, some of the coldest bottom water climbs much faster than the old picture allowed.",
+        "Benefit: better maps of how deep water moves make climate forecasts more truthful. The Atlantic has a slow overturning circulation, a conveyor that carries warm water north and cold water south. It shapes weather and rain for whole continents. If models know where the shortcuts are, they can better judge how this conveyor will change as the world warms. Honest plumbing means fewer surprises.",
+        "NOT benefit: this study does not say deep water reaches the surface at once. It gives no date for any collapse of the Atlantic circulation. It follows one tracer, in one basin, over thirty years. The ocean is vast, and other basins may behave differently. One shortcut is a correction to the map, not the whole map redrawn.",
+        "Use it simply: respect the ocean as part of daily life, even far from any coast. Its stored heat shapes the rain that fills wells and the seasons that feed fields. When you hear a climate claim, ask what was measured, where, and for how long. Thirty years of patient measuring beats thirty seconds of loud opinion."
       ],
-      "note": "Angie, from far away, what shines about our planet is not the noise. It is the deep, quiet water.",
+      "note": "Angie, the deepest water still finds its way toward the light — slowly, and by a road nobody saw.",
       "minutes": 4
     },
     {
-      "id": "medical-first-true-map-of-a-brain",
+      "id": "medical-every-brain-becomes-its-own",
       "category": "Medical",
-      "title": "The First True Map of a Brain",
-      "subtitle": "New research · Nature, 16 Dec 2026",
-      "summary": "Scientists published the most complete wiring map of a mouse brain ever made, neuron by neuron. Education only, not medical advice.",
+      "title": "Every Brain Becomes Its Own",
+      "subtitle": "New research · Nature Neuroscience, 17 Dec 2026",
+      "summary": "Children's brain networks start alike. Life slowly makes each one individual. Education only, not medical advice.",
       "body": [
-        "Your brain has about 86 billion neurons. A neuron is a brain cell that carries signals, like a tiny wire with branches. Thinking, memory, feeling, and movement happen because these cells signal to each other in patterns, billions at a time.",
-        "For a hundred years, scientists mapped the brain simply: this region for sight, that region for speech. That helped, but it hides the truth. Inside every region are many kinds of neurons, each with its own shape and connections. Knowing the name of a city is not knowing its streets.",
-        "On 16 December 2026, Nature published a flagship study from the BRAIN Initiative Cell Census Network, dozens of laboratories working together. In adult mice, whose brains share the same basic plan as ours, they built the most complete blueprint of brain wiring ever made for a vertebrate, an animal with a backbone. They reconstructed more than 25,000 individual neurons, following their branches across whole brains. The data is free for any researcher in the world.",
-        "Benefit: conditions like Alzheimer's disease, which slowly steals memory, are not problems of one region. They are problems of circuits, connected paths of neurons. Until now scientists often had to guess those circuits. Now, in the mouse brain, they can look. The map may also teach builders of artificial intelligence how a real brain wires itself.",
-        "NOT benefit: this is a mouse brain, not a human brain. No one has mapped a human brain neuron by neuron. This does not cure Alzheimer's, does not explain consciousness, and says nothing about your own health. It is a foundation, like the first map of a coastline. The exploring will take years.",
-        "Use it simply: guard sleep, movement, and learning, because that is how the brain keeps its connections strong. When a headline promises a brain cure, ask: in mice, or in people? And if memory or mood changes in someone you love, see a doctor. A map cannot diagnose. Only a doctor can."
+        "The brain is not one solid thing. It is a city of networks. A network is a group of brain areas that work together, like a team. One network helps you pay attention. Another helps you remember. Another is busy when your mind wanders and dreams.",
+        "For years, scientists mostly studied the average brain: many people's scans mixed together, like a photograph of a crowd where every face blurs into one. The average is useful, but it hides the person. On 17 December 2026, researchers led from the University of California San Diego reported in Nature Neuroscience the first study to map these networks person by person in children. They used precision functional mapping, which means scanning one person many times to see their own brain pattern clearly. The study covered 12 children, aged 8 to 12, and the data was shared openly for other scientists.",
+        "What they found is quiet and beautiful. The children's brain networks were more similar to each other than adults' networks are. Young brains start out following a shared pattern. As we grow, each brain becomes more individual, more its own. Learning, language, love, loss, practice, and pain slowly redraw the map, until no two adults carry quite the same city inside their heads.",
+        "Benefit: if scientists can map one person's brain networks reliably, future care can become personal instead of average. A treatment for attention, mood, or tics could one day be aimed at the child's own map, not at a blurred crowd photograph. A tic is a sudden movement or sound a person cannot easily control. Open data also means scientists everywhere can build on the work without starting from zero.",
+        "NOT benefit: this is not a diagnosis tool and not a treatment. Diagnosis means naming an illness correctly so it can be treated. Twelve children is a small number, chosen for depth of scanning, not for representing all children. The study compared children with adults; it did not follow the same children into adulthood, so it does not prove experience alone causes the change. No scan can read a child's thoughts or worth.",
+        "Use it simply: remember a child's brain is still being written. Sleep, reading aloud, conversation, play, and calm routines are the pen. Do not compare children as if they were copies. And if a child loses skills they once had, or has seizures, severe headaches, or big changes that do not pass, see a doctor. This card is education, not medical advice."
       ],
-      "note": "Angi, they traced one small brain's branches and found a forest. A human heart may be wired the same way.",
+      "note": "Angi, no two minds carry the same city — yours was drawn by everything you have lived, and it is still being drawn.",
       "minutes": 4
     },
     {
-      "id": "improvement-how-to-win-friends",
+      "id": "improvement-thinking-fast-and-slow",
       "category": "Improvement",
-      "title": "How to Win Friends and Influence People",
-      "subtitle": "Dale Carnegie · the secret is not tricks, it is respect",
-      "summary": "The most loved book ever written about speaking with people. Every person is hungry to feel important. Honest respect opens doors that pressure cannot.",
+      "title": "Thinking, Fast and Slow",
+      "subtitle": "Daniel Kahneman · the two minds inside every decision",
+      "summary": "Inside you are two ways of thinking: one fast and feeling, one slow and careful. Most mistakes happen when the fast one jumps and the slow one sleeps.",
       "body": [
-        "Dale Carnegie was a poor farm boy who became a teacher of public speaking in New York. His students were shopkeepers, engineers, and managers. They wanted one thing: to deal with people without fear. He tested every idea in his classes for years. The book came out in 1936 and has sold over 30 million copies since.",
-        "His whole teaching rests on one truth. Every person you meet is hungry for one thing above money and praise: to feel important, to be seen and respected. Most of us think about ourselves. The person who honestly thinks about the other person's hunger becomes rare, and people open doors for rare people.",
-        "So: do not criticise, condemn, or complain, because criticism makes people defend themselves, not change. Give honest appreciation, true and specific. Appreciation is not flattery. Flattery is false praise given to get something, and people smell it. Speak about what the other person needs, not only what you need.",
-        "Become genuinely interested in other people. A person's name is, to that person, the sweetest sound in any language, so learn names and use them. Be a good listener. When you must persuade, never begin by telling someone they are wrong. Begin in a friendly way. If you are wrong, admit it quickly. When you correct someone, praise first and let them save face, which means keeping their dignity in front of others.",
-        "Benefit: these rules work in a shop, a family, and a marriage, because they are about dignity. A worker who feels seen works with his heart. A child who is listened to tells you the truth. Influence does not come from pressure. It comes from making people feel their importance is safe with you.",
-        "NOT benefit: the book is old, and some examples feel dated. Its rules can also be misused as a mask for manipulation. Carnegie warned against that: the interest must be genuine. And kindness is not weakness. Some people must be refused, and some truths spoken plainly.",
-        "Use it today: learn one person's name properly. Listen to someone for five full minutes without interrupting. Give one honest, specific appreciation, the true thing you noticed. That is the whole book, at the size of one day."
+        "Daniel Kahneman was a psychologist who won the Nobel Prize in Economics, a prize for money given to a man who studied the mind. His book Thinking, Fast and Slow (2011) has sold more than 2.6 million copies in more than 60 languages. Its idea is simple enough for a child and deep enough for a lifetime: inside you there are two ways of thinking.",
+        "System 1 is fast. It answers at once: that face is angry, that road is safe, two plus two is four. It works by feeling, habit, and pattern. It is quick and often right; it kept our ancestors alive. System 2 is slow. It checks sums, weighs evidence, and asks: is that really true? But it is lazy. It prefers to let System 1 answer, and wakes only when something feels difficult or wrong.",
+        "Kahneman names the fast mind's tricks. Anchoring: the first number you hear pulls your guess toward it, even when it means nothing. A seller names a high price first, and the real price feels like a gift. Availability: what comes easily to mind feels common, so one vivid story frightens us more than quiet statistics. The halo effect: if a person shines in one thing, we believe them in everything. Loss aversion: losing 100 hurts about twice as much as gaining 100 pleases. And the planning fallacy: we always think a project will take less time and money than it will.",
+        "Benefit: once you can name a trick, you can catch it in the act. Before a big decision, ask: what is the first number I heard, and who chose it? Am I judging by one vivid story? Would I buy this if I did not already own it? What do similar projects usually cost, in the real world, for other people? These questions wake System 2. They are slow, and that is their power.",
+        "NOT benefit: knowing the tricks does not remove them. Kahneman himself said he still fell for them. Some of the book's smaller studies have been questioned by later science, as happens with all research. And fast thinking is not the enemy. In danger, in sport, in reading a face, speed is wisdom. The goal is not to kill System 1, but to know when to let it drive and when to take the wheel.",
+        "Use it today: for a decision that costs real money or years, sleep one night and write the reasons on paper. Paper wakes System 2. Ask how long this took others, not how long you hope. When a price is named first, name your own number before you answer. Keep a small decision diary: write what you expect, then later read what happened."
       ],
       "minutes": 5
     }
