@@ -1,73 +1,72 @@
 {
- "date": "2026-12-23",
- "label": "Latest daily reading edition · 23 Dec 2026",
+ "date": "2026-12-24",
+ "label": "Latest daily reading edition · 24 Dec 2026",
  "items": [
   {
-   "id": "novel-hadji-murat",
+   "id": "novel-jane-eyre",
    "category": "Novel",
-   "title": "Hadji Murat",
-   "subtitle": "Leo Tolstoy · written 1896–1904, published 1912",
-   "summary": "A feared mountain fighter crosses to his enemy to save his family, and waits while empires move too slowly.",
+   "title": "Jane Eyre",
+   "subtitle": "Charlotte Brontë · 1847",
+   "summary": "A poor, plain orphan refuses to become small inside, and chooses love only as an equal.",
    "minutes": 3,
-   "note": "Angi, even crushed in the dust, that flower was still reaching for the light; may your heart always know that quiet strength.",
+   "note": "Angi, Jane crossed the cold moor with empty hands and still would not sell her soul; may your heart always know its own worth that clearly.",
    "body": [
-    "The story begins with a flower. Walking home across summer fields, the narrator sees a Tartar thistle — a wild plant with sharp prickles and a deep red flower — standing apart in a ditch. Later he sees another thistle run over by a cart wheel, black with dirt, one side broken, its red heart torn open. And still it stands, as if to say: I am alive, and I will not give in. That flower brings to his mind a man of the Caucasus mountains: Hadji Murat.",
-    "In the middle of the nineteenth century, the Russian Empire was trying to take the Caucasus, village by village. The mountain peoples fought back under Imam Shamil, a religious and military ruler. Hadji Murat, a hadji — a Muslim who has made the pilgrimage to Mecca — was Shamil's most feared commander. His youth was marked by murder: the young khans he grew up beside were killed, and his brother Osman died too. From that day he carried a debt of blood, a duty that waits.",
-    "Then, one November night in 1851, Hadji Murat rides not to attack the Russians, but to surrender to them. It is not for money, and not from fear. Shamil has taken his family hostage in Vedeno — his old mother Patimat, his wife, and his young son Yusuf. Shamil's message is plain: return, or your son will be blinded. Hadji Murat has crossed to the enemy to beg for soldiers and one fast campaign to free them.",
-    "The Russians receive him with honour. He sits at bright tables in Tiflis, quiet in his mountain dress, polite to everyone, while officers drink and boast. But both sides are playing a game. The Russians do not fully trust him. They promise, write letters, ask Petersburg, and delay. Far away, Emperor Nicholas I signs orders with cold indifference: use the man, watch the man. For an empire, waiting costs nothing. For a father, waiting costs everything.",
-    "At last he understands: no rescue is coming in time. Moved to Nukha under polite guard, he escapes with his few faithful followers and rides for the mountains to save his family himself, or die trying. Russian Cossacks — frontier horsemen — hunt him down. Surrounded and wounded, he fights to his final breath, standing upright like the thistle, and is killed.",
-    "Tolstoy returns us to the crushed flower in the dust. The wheels of empire, of Shamil's ambition, of revenge and duty rolled over Hadji Murat, and still he never lay down inside. Loyal to his family, faithful to his God, courteous to enemies, fearless before death — the world could kill him, but it could not make him small."
+    "Jane Eyre is ten, an orphan — a child whose parents are dead — living at Gateshead with aunt Mrs Reed, who hates her. Cousin John hits her and throws a book at her head. Jane fights back with words, so she is locked in the cold red-room where her uncle died, screams, and faints. Mrs Reed sends her to Lowood, a hard charity school for poor girls, lying that Jane is a liar.",
+    "At Lowood food is small, washing water freezes, and master Mr Brocklehurst preaches humility — being low and simple — while his family wears silk. But Jane finds learning and one true friend, Helen Burns, who teaches her not to let cruelty make her heart cruel. Helen dies of a lung sickness beside Jane. After eight years Jane teaches, then seeks work as a governess — a woman living in a house teaching its children. Thornfield Hall answers.",
+    "At Thornfield Jane teaches little Adèle and hears a strange, joyless laugh from the third floor. One icy evening a rider falls from his horse and Jane helps him stand: Edward Rochester, the master, dark and rude, yet first to speak to her as an equal mind. Love grows in their evening talks. But Jane saves him from his burning bed, and a bleeding stranger whispers 'she' attacked him behind a locked door. Something is hidden here.",
+    "Rochester pretends he will marry beautiful Blanche Ingram to test Jane. In the garden she bursts out: she is no bird, no net can hold her; poor and plain, her soul speaks to his as an equal before God. He confesses the game and asks her to marry him. She says yes. But before the wedding a tall wild woman tears Jane's veil in two, and in church a lawyer stops it: Rochester already has a wife living — Bertha Mason, mind broken, locked upstairs.",
+    "Rochester begs Jane to live as wife in everything but law. She loves him more than life, but will not become someone she cannot respect. Before dawn she leaves, walks the moors — wide wild land — hungry, sleeping under hedges, until she collapses at Moor House. The Rivers family nurses her. Her uncle in Madeira has died leaving her twenty thousand pounds, and the Rivers are her cousins; she shares the money equally. St John asks her to marry without love for India; she refuses. Then she hears Rochester crying her name across distance, and returns.",
+    "Thornfield is a black ruin. Bertha set it on fire and died; Rochester saved his servants, tried to save her, and lost one hand and his sight. Jane finds him blind at Ferndean. She comes as an equal — own money, family, free choice. No law stands between them. They marry quietly: Reader, I married him. Sight partly returns, enough for sky, trees, and their first child's face. The orphan ends not rescued, but free, freely choosing love."
    ]
   },
   {
-   "id": "science-the-third-thumb",
+   "id": "science-the-battery-that-learned-to-breathe-again",
    "category": "Science",
-   "title": "The Third Thumb",
-   "subtitle": "New research · Nature Communications, 21 Dec 2026",
-   "summary": "After seven days with a robotic extra thumb, the brain treats it more like a real finger.",
+   "title": "The Battery That Learned to Breathe Again",
+   "subtitle": "New research · Nature Materials, 21 Dec 2026",
+   "summary": "A strong single-use battery chemistry trusted in pacemakers for fifty years has been made rechargeable in the laboratory.",
    "minutes": 3,
-   "note": "Angi, the brain made room for a finger it was never given; there is room in a life for more tenderness than we think.",
+   "note": "Angi, some doors do not need to be broken; they only need a gentler road home.",
    "body": [
-    "Imagine waking tomorrow with an eleventh finger. Not flesh and bone — a small robotic one, worn opposite your real thumb and moved by your toes through sensors in your shoes. A sensor is a small part that feels movement and sends a signal. At first it is a strange extra. But after a week of practice, your brain begins to treat the robot finger as part of you.",
-    "That is what a Cambridge-led team reported on 21 December 2026 in Nature Communications. The device, called the Third Thumb, was designed by Dani Clode; the group is led by Professor Tamar Makin, who studies how the brain maps the body. More than one hundred people took part. Blindfolded, they judged touch through the robotic finger — where it happened and how long it lasted. They could do it.",
-    "Then came the deeper test. The team used fMRI, a scanner that shows which parts of the brain are working, like a city map showing which districts have their lights on. The robotic thumb had its own small area in the somatosensory cortex — the part of the brain that receives touch and maps the body. After seven days of training, that area became better organised and more like the areas of real fingers. Lead researcher Lucy Dowdall called the speed surprising.",
-    "Benefit: hope for people who have lost a hand or finger, or whose hands do not work as they should. Artificial hands have long been tools, controlled like machines from outside. If the brain can accept a robotic finger into its own body map, future devices may feel less like tools and more like part of the person. That matters for skill, and even more for dignity. It also shows the adult brain is not a printed atlas, but a garden growing toward whatever we practice.",
-    "NOT benefit: this is not a product you can buy, and not a treatment. It shows adaptation — slowly changing to fit something new — in a laboratory, over one week. It does not prove an extra thumb helps over months, is safe for everyone, or that changes last after the device comes off. Anyone selling a miracle finger today is ahead of the science.",
-    "Use it simply: you need no robot. The brain makes room for what you practice daily. Choose one skill — ten minutes of writing, drawing, a language, an instrument — and give it seven honest days. Do not judge on day one, when it feels foreign. Foreign is how every new finger feels at first. Judge on day seven, and notice how the map has moved."
+    "Some batteries are like candles: lit once, they give light, then they are finished. For over fifty years one of the strongest battery chemistries has been like that: lithium–carbon fluoride, Li–CFx. It stores great energy for its weight, so it is trusted in pacemakers — small devices helping a heart keep rhythm — and military equipment. But once used it cannot be charged again. The chemistry locks shut, like a door opening only one way.",
+    "On 21 December 2026, University of Maryland and SLAC researchers reported in Nature Materials a way to open that door. Led by Professor Chunsheng Wang, they did not force fluorine — the element locking the battery — back by the hard road. They gave it a different road home. A solid material in the cathode, the battery's positive side, supplies helper elements bromine and iodine. During charging they join fluorine and slip between graphite layers, holding weakly, so during discharge they let go. The battery breathes instead of locking forever.",
+    "The numbers are striking. Laboratory cells delivered 840 watt-hours per kilogram of electrode — a watt-hour measures stored energy — far above ordinary rechargeable batteries. First cycle, 99.6 percent of charge put in came back out. After one thousand cycles, cells kept 75 percent of capacity, how much charge they can hold. A candle lit a thousand times is no longer a candle.",
+    "Benefit: energy without weight. Cars could travel farther, drones fly longer, medical devices run years without replacement — for a pacemaker patient, fewer operations means safety and peace. Rechargeable also means fewer thrown-away cells and less mining. The design is solid-state, no liquid to leak or catch fire easily, pointing to stronger, safer batteries.",
+    "NOT benefit: this is a laboratory result, not a product. The 840 figure counts only the electrode, not the whole battery with casing, so a real one stores less per kilogram. Thicker cathodes lost contact inside and capacity fell. Keeping contact at large size, cheaply, for years is the hard road to a battery you can buy. Do not expect it in a phone next year.",
+    "Use it simply: the team did not push harder on a locked door; they built a kinder road around it. When a habit, skill or hard conversation will not move by force, ask what small side road makes return possible. And care for batteries you own: charge gently, keep from great heat, take dead ones to a collection point, not rubbish."
    ]
   },
   {
-   "id": "medical-the-guards-who-age-too-fast",
+   "id": "medical-the-sponge-that-quiets-the-hearts-fire",
    "category": "Medical",
-   "title": "The Guards Who Age Too Fast",
-   "subtitle": "New research · Circulation Research, 21 Dec 2026",
-   "summary": "In a failing heart, guard cells grow old too fast and may help the scarring. Education, not medical advice.",
+   "title": "The Sponge That Quiets the Heart's Fire",
+   "subtitle": "New research · Circulation Research, reported 23 Dec 2026",
+   "summary": "Scientists built a molecular sponge that captures one tiny molecule driving inflammation in the heart. Education, not medical advice.",
    "minutes": 3,
-   "note": "Angi, even the heart's guards grow tired in a hard place; be gentle with the hearts around you, including your own.",
+   "note": "Angi, even a heart under attack by its own guards can be protected by one small, precise mercy.",
    "body": [
-    "Inside your heart there are guards called macrophages — a hard word meaning big eater cells. They patrol the heart muscle, eat dead cells and germs, clean up after damage, and help repair. When young and calm, they protect the heart. New research says that in a failing heart — one that cannot pump strongly enough — these guards grow old too fast, and their old age may push the heart toward scarring, stiff tissue that cannot stretch like healthy muscle.",
-    "On 21 December 2026, Babaei Khorzoughi and colleagues published their study in Circulation Research, a leading heart journal. They examined heart tissue from people with heart failure and compared it with healthy hearts, reading gene activity cell by cell; a gene is one instruction inside a cell. Of all the heart's cell types, macrophages carried the strongest signs of aging. Even in young patients, the guards looked older than guards in older, healthy people.",
-    "Then came the surprising part. Comparing blood and heart from the same patients, the aging was not arriving through the blood, like tired soldiers sent from far away. It was born inside the heart itself: the strained environment was aging its guards. At the centre sat miR-27b, a tiny molecule that can switch other instructions off. In mice with strained hearts, blocking miR-27b calmed the aged guards and reduced scarring. A stiff heart cannot relax and fill properly, so it weakens further.",
-    "Benefit: a new target. Heart failure treatment has mostly helped the heart pump or lowered its load. If aged macrophages help drive scarring, calming them might one day slow the disease itself, not only its symptoms. It may also explain why two hearts with the same damage heal so differently: part of the answer may be the age of the guards inside.",
-    "NOT benefit: this is education, not medical advice, and not a treatment. The blocking experiment was in mice, not people, and many mouse results fail in human hearts. Macrophages also defend against infection, so calming them too much could open other dangers. No one should wait for this medicine instead of treatment a doctor has prescribed. The road to a safe pill is measured in years.",
-    "Use it simply: respect the environment your heart lives in — know your blood pressure, sleep enough, do not smoke, treat diabetes. Take prescribed medicine exactly as directed, even when you feel well, and move a little daily as your doctor allows. New breathlessness, swelling in feet or legs, fainting, or chest pain needs a doctor soon; chest pain spreading to arm, neck, or jaw with sweating is an emergency — call for help at once."
+    "Sometimes the body's guards make a mistake. In autoimmune myocarditis, the immune system — the army fighting germs — attacks the heart muscle itself. Autoimmune means attacking the body's own parts; myocarditis is inflammation of heart muscle. The heart swells, weakens, and can fail. Strong medicines calm the whole army, but act everywhere and raise infection risk. Doctors dream of a precise tool: quiet only the part harming the heart.",
+    "On 23 December 2026, CNIC researchers in Spain, led by Dr Pilar Martín, reported such a tool in Circulation Research. They had earlier found a tiny molecule in blood signalling this disease: miR-721 in mice, with a matching human form. A molecule is matter too small to see. Now they found it is also an attacker. Immune cells called Th17 lymphocytes release it in tiny bubbles; it switches off a natural brake, making them aggressive and pouring out substances that inflame the heart.",
+    "So they designed a molecular sponge, shaped to capture miR-721 and hold it so it cannot work. In mice with the disease, given early, it reduced inflammatory cells reaching the heart, lessened tissue inflammation, and preserved pumping. Human cell experiments suggest a similar mechanism in people.",
+    "Benefit: precision. Today's treatment floods a whole garden to put out one fire; a sponge carries water to the exact flame. If made safe for people, it might calm heart inflammation while leaving the rest of the army free against real infections. The same molecule could serve twice: blood test to detect early, then treatment target. Find the messenger, stop the message.",
+    "NOT benefit: education, not medical advice, and no treatment anyone can receive today. Tested in mice, early, in a laboratory — preclinical, before testing in people. Human safety and benefit are unknown, and many mouse results never become medicines. Never wait for a sponge instead of seeing a doctor; early treatment today saves hearts now.",
+    "Use it simply: respect chest symptoms after illness; myocarditis often follows a virus. Chest pain, unusual breathlessness, racing or skipping heartbeat, or deep tiredness after flu means rest and see a doctor, do not train through it. Take prescribed medicines exactly as directed. Chest pain spreading to arm, neck or jaw with sweating is an emergency — call for help at once."
    ]
   },
   {
-   "id": "improvement-the-richest-man-in-babylon",
+   "id": "improvement-ikigai",
    "category": "Improvement",
-   "title": "The Richest Man in Babylon",
-   "subtitle": "George S. Clason · 1926 · money habits",
-   "summary": "A part of all you earn is yours to keep: save first, then let the saved coins work.",
+   "title": "Ikigai",
+   "subtitle": "Héctor García & Francesc Miralles · 2016 · meaning",
+   "summary": "A reason to rise each morning, grown a little every day like a garden.",
    "minutes": 3,
    "body": [
-    "In 1926, George S. Clason told money stories set in ancient Babylon, city of gold and clay tablets. The Richest Man in Babylon has sold more than two million copies and is still handed from parents to children. Why does a book of parables — short stories that teach a lesson — outlive a thousand clever finance books? It teaches habits, and habits do not expire.",
-    "Two friends, Bansir the chariot maker and Kobbi the musician, work hard and stay poor. They ask Arkad, the richest man in Babylon, once a poor scribe, to teach them. His first lesson: a part of all you earn is yours to keep. Not what is left after spending, because nothing is ever left. Pay yourself first, at least one coin in every ten, before the baker, the landlord, or pleasure. Wealth grows like a tree, from a seed you refuse to eat.",
-    "Arkad teaches seven cures for a lean purse. Save at least a tenth of all you earn. Separate needs from desires — things you want but do not truly need. Make your gold multiply: put savings to work carefully. Guard your treasure from schemes you do not understand. Own your shelter wisely where that is truly wise. Prepare while young for years when you cannot work. Increase your ability to earn: the biggest asset most people own is themselves.",
-    "Later, Arkad's son loses a bag of gold to foolish ventures and earns his way back by the Five Laws of Gold: gold comes to the saver, works for the wise, stays with the cautious, and flees the greedy. Dabasir the camel trader, deep in debt — money owed that must be repaid — faces every creditor and pays each a fixed part of his earnings until the debt is cleared.",
-    "Benefit: money becomes a routine, not a mystery. Save first, spend on needs before desires, let savings work but guard them like sheep. None of this needs luck or a rich family — only doing it every month, especially when it feels too small to matter.",
-    "NOT benefit: the book will not turn a poor wage rich by magic. If income is below food and shelter, saving a tenth may be impossible for a season. It says little about inflation — money slowly buying less — cruel-interest debt, modern scams, or insurance. Read it as a foundation, not a full house.",
-    "Use it today: when money next reaches your hand, first move one coin in ten — or one in twenty, if ten is honestly impossible — somewhere you do not touch for spending. Then write every coin of spending for seven days, marking each need or desire. Most purses leaked through desires wearing the clothes of needs. Plug one leak."
+    "Ikigai is a Japanese word meaning roughly a reason for being — what makes you want to get out of bed. In 2016 Héctor García, who lives in Japan, and Francesc Miralles published Ikigai: The Japanese Secret to a Long and Happy Life. It sold over five million copies in over sixty languages, because it asks the question beneath all others: not how to be richer or faster, but why wake up at all?",
+    "They visited Ogimi in Okinawa, where many live past one hundred — centenarians. Elders there, farmers, fishermen and grandmothers, had no secret potion. They worked gently, ate until eighty percent full, moved daily, kept close friends, laughed often, and always had something small and meaningful tomorrow: a garden, a neighbour, a craft. Ikigai was not one grand purpose found in youth. It was a thread held daily, and the thread held them.",
+    "The famous picture is four circles: what you love, what you are good at, what the world needs, what you can be paid for. Where they meet is ikigai. The deeper teaching is simpler: stay gently active, eat less than full, keep friends close, walk and stretch daily, smile, give thanks, live in the present, and seek flow — being so absorbed that time disappears, like a painter or a grandmother tending herbs. A long happy life is thousands of ordinary days with a little flow, movement, friendship, and a reason to rise.",
+    "Benefit: permission to be small and steady. Many success books shout dream bigger, hustle harder, never rest. Ikigai whispers: find the reason fitting your heart, move gently, keep friends close, let meaning grow like a garden, not explode like a firework. Purpose is not only for young or rich; a hundred-year-old farmer has it, and so can a student, mother, shopkeeper or retired teacher.",
+    "NOT benefit: the four circles are a modern Western picture, not ancient Japan; there ikigai is an everyday word, not a formula. Okinawa's story also involves records, diet, genes and history, and no study proves ikigai alone adds years. A reason to rise does not pay rent, cure illness, or fix an unjust workplace. Read it as a warm compass, not a scientific promise.",
+    "Use it today: list what you love, what you do well, what people near you need, what could earn money. Test one small overlap this month. Eat eighty percent full, walk after meals, call a friend, spend ten minutes in flow, and before sleep name tomorrow's small reason to rise. Do not hunt ikigai like buried treasure. Grow it daily."
    ]
   }
  ]
