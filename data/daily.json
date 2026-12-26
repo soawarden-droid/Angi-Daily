@@ -1,41 +1,43 @@
 {
- "date": "2026-12-25",
- "label": "Latest daily reading edition · 25 Dec 2026",
+ "date": "2026-12-26",
+ "label": "Latest daily reading edition · 26 Dec 2026",
  "items": [
   {
-   "id": "science-the-star-that-was-a-black-hole-in-disguise",
+   "id": "science-the-ocean-that-slows-the-land-that-still-warms",
    "category": "Science",
-   "title": "The Star That Was a Black Hole in Disguise",
-   "subtitle": "New research · Nature, MIT report 22 Dec 2026",
-   "summary": "A bright red light in the young universe may be a black hole wearing a thick coat of hydrogen gas.",
+   "title": "The Ocean That Slows, the Land That Still Warms",
+   "subtitle": "New research · Nature, 9 Dec 2026",
+   "summary": "If a great Atlantic current grows weak, will Europe turn cold? New research says: mostly, no.",
    "minutes": 3,
-   "note": "Angi, even in the dark, some lights are not what they first seem; we learn them only by staying and looking longer.",
+   "note": "Angi, two quiet forces can pull on one life at the same time; wisdom is learning which pull is stronger, and where we truly stand.",
    "body": [
-    "Far away, in the very young universe, astronomers found a light that does not behave like a normal star. It is called MoM-BH*-1. NASA's James Webb Space Telescope found it in a survey named “Mirage or Miracle.” A mirage is a false picture; a miracle is a true wonder. This light may be a little of both.",
-    "Its light comes from only a few hundred million years after the Big Bang, the beginning of our universe. Stars and galaxies — huge families of stars, gas and dust — were still young. MoM-BH*-1 is bright and red, about as wide as our whole solar system. At first it can look like one enormous star.",
-    "But it gives out about 100 billion times more energy than any known star can make by fusion, the fire inside a star where small atoms join and release light. No normal star fire is strong enough. So researchers made computer models — copies used to test an idea. The best explanation is strange and quiet: at the centre sits a black hole, about 100,000 times as heavy as our Sun. A black hole is a place where gravity is so strong that even light cannot escape from its centre. Around it is a thick coat of hydrogen, the lightest gas in the universe. The coat makes it look, from far away, like a star. The team calls it a “black hole star.”",
-    "Two clues support this. Its light has a very deep Balmer break, a sharp change in light that fits thick hydrogen gas. And there is almost no sign of heavier elements, the kinds of matter made later inside stars. The gas looks young and clean. Because this object shines brighter than its own galaxy, scientists can study its light directly.",
-    "Benefit: understanding. Webb has seen many small red objects in the early universe, called “little red dots.” If some are black holes wearing coats of gas, a big mystery becomes smaller. We would learn how the first black holes grew so large, so fast, when the universe was still young.",
-    "NOT benefit: this is evidence, not final proof. No one has seen the black hole with eyes; it is inferred — worked out from clues and models. One object is not a whole family. It may explain some little red dots, not all. More objects and stronger models are still needed.",
-    "Use it simply: tonight, if the sky is clear, look up for one quiet minute. The light you see left its star long ago. And use the same care with people and news: when something looks simple and bright, ask what coat it may be wearing, and what the evidence really shows."
+    "In the Atlantic Ocean there is a great moving river of water. Its short name is AMOC. A current is water moving in one direction, like a river inside the sea. This one carries warm water toward the north, near Europe. Then the water cools, sinks deep, and travels back south. This helps keep parts of Europe warmer in winter.",
+    "Now the Earth is warming. Ice near Greenland melts. Fresh water — water without salt — flows into the sea. Fresh water is lighter than salty water, so it does not sink as easily. For this reason, many scientists expect the AMOC to grow weaker in this century. Some fear it could even stop.",
+    "So: if this warm river slows, will Europe become cold while the world warms? Two forces pull in opposite ways. Warming air pushes Europe hotter. A weaker ocean current pushes Europe colder. Which force wins?",
+    "Researchers ran 72 computer simulations of the Earth, from 2015 to 2100. A simulation is a computer copy of the world, used to test what may happen. They tried low, middle and high pollution, and added different amounts of fresh water near Greenland to weaken the current by different amounts.",
+    "The answer was clear and calm. For every 10 percent that the current weakens, average land temperature in Europe cools by about 0.23 degrees Celsius. Average means the middle over a long time. That cooling is real. But in most of Europe, warming from greenhouse gases is stronger. Greenhouse gases are gases in the air that hold heat, like a blanket around the Earth. So most of Europe keeps warming, even with a weaker ocean. Only the edge near the Atlantic — Ireland, Britain, Iceland, and the coasts of France, Spain and Portugal — could truly cool if the weakening is large.",
+    "Benefit: a clearer map of the future. It also protects us from false comfort. A weaker ocean will not save Europe from warming. The blanket of greenhouse gases is still there.",
+    "NOT benefit: this study looked only at average temperature. An average can hide hard days. It did not study heavy rain, drought — a long time with too little rain — strong storms, cold snaps, or the sea rising near coasts. And simulations are not the real future; the real ocean may weaken faster or slower.",
+    "Use it simply: when you hear a big climate claim, ask two questions. Is this about the average, or about extreme days? And which force is stronger here, in this place? At home, use less energy where you can, waste less food, and walk or share transport when it is safe. Today, save energy in one small way you can repeat tomorrow."
    ]
   },
   {
-   "id": "medical-why-two-hearts-end-differently",
+   "id": "medical-a-small-message-that-copies-itself-to-help-the-heart",
    "category": "Medical",
-   "title": "Why Two Hearts End Differently",
-   "subtitle": "New research · Circulation, reported 22 Dec 2026",
-   "summary": "Genes may help explain why similar blocked arteries weaken one heart and spare another. Education, not medical advice.",
+   "title": "A Small Message That Copies Itself to Help the Heart",
+   "subtitle": "New research · Nature Biomedical Engineering, 21 Dec 2026",
+   "summary": "In animals, a self-copying RNA helped injured hearts grow new small blood vessels. Education, not medical advice.",
    "minutes": 3,
-   "note": "Angi, a heart carries more than blood; it also carries the quiet story of those who came before us.",
+   "note": "Angi, the heart does not only beat; quietly, given a chance, it also tries to mend the roads that feed it.",
    "body": [
-    "The heart is a muscle. It beats all day and all night, and it needs its own blood to stay strong. Small vessels called coronary arteries carry blood to the heart muscle. If they become narrow or blocked, this is coronary artery disease. If blood stops suddenly, part of the heart can be hurt: that is a heart attack.",
-    "Doctors have long seen a painful mystery. Two people can have similar blocked vessels. One heart stays fairly strong. The other heart muscle becomes weak over time, until it cannot pump well enough. That is heart failure. Why do two similar hearts end so differently?",
-    "On 22 December 2026, Cleveland Clinic researchers led by Dr Krishna Aragam reported a large study in Circulation, a leading heart journal. They used four studies with about 1.3 million people. They looked at inherited genetic risk. Genes are the instruction pages we receive from our parents; inherited means passed down in a family.",
-    "Genes helped explain who was more likely to develop weak heart muscle after coronary artery disease, even when the amount of artery disease was similar. In simple words: the blocked road matters, but so does the heart that must live with that road. Some hearts seem born with more protection, some with less.",
-    "Benefit: earlier care for the right people. If doctors can one day use genetic information well, they may watch high-risk patients more closely, start heart-protecting treatment earlier, and check the muscle more often. It also brings kindness: when one relative becomes very ill and another does not, it is not always because one was careless. Bodies are not equal in hidden risks. Knowledge can replace blame.",
-    "NOT benefit: education, not medical advice. Genes are not destiny. Higher risk does not mean heart failure will surely happen; lower risk does not mean a person is safe. Smoking, blood pressure, diabetes — blood sugar staying too high — cholesterol, movement, sleep and treatment still matter very much. This study gives no ready genetic test for daily clinic use, and does not prove such a test today saves lives.",
-    "Use it simply: know your family story. Gently ask if close relatives had heart attacks, heart failure, or sudden death young, write it down, and share it with a doctor. Protect the basics: do not smoke, move most days if your doctor says it is safe, check blood pressure and sugar, take prescribed medicines as directed. Chest pain or pressure, new breathlessness, fainting, or a very fast or uneven heartbeat needs urgent care."
+    "The heart is a strong muscle. It beats day and night, pushing blood everywhere. Blood carries oxygen, the part of air our cells need. The heart itself needs blood too, through small vessels — tiny tubes that carry blood.",
+    "In a heart attack, one vessel becomes blocked. Part of the muscle gets no oxygen and begins to die. Doctors work fast to open it; that saves lives. But some muscle stays injured. Scar tissue forms — stiff tissue that does not beat like healthy muscle — and the heart can grow weaker.",
+    "Our cells use a messenger called RNA — like a small written note. It tells the cell: make this protein, a tiny worker molecule. Normal messenger RNA gives the note once, then breaks down, so doctors need a larger dose, or must give it again and again.",
+    "A team in Japan made RNA that copies itself inside the cell, for a limited time: self-amplifying RNA. One note makes more copies, so the cell makes much more protein from a smaller dose. In mouse hearts after heart attacks, the same dose made over 30 times as much protein as normal RNA, and lasted longer.",
+    "They put in the note for VEGF, a protein that tells the body to grow new small vessels. One dose into the heart after a heart attack improved blood flow. New vessels grew, scar was less, the heart kept its strength better, and animals survived better. Rabbits, whose hearts are closer to human hearts, showed similar results.",
+    "Benefit: gentle repair. Instead of bringing new cells from outside, this asks the heart's own cells to make a helpful protein for a while. If it one day works safely in people, it could help hearts heal after a heart attack, with better blood flow and less scar.",
+    "NOT benefit: education, not medical advice. This was tested in animals, not people. Safety, human dose and hospital use are unknown. It does not open a blocked vessel or replace emergency care. Too much vessel growth could cause harm, so many more tests must come first.",
+    "Use it simply: know the warning signs — chest pain or pressure, pain to arm, neck, jaw or back, short breath, cold sweat, sudden strong tiredness. Seek emergency help at once. Protect your vessels daily: do not smoke, move most days as your doctor allows, and check blood pressure, sugar and cholesterol."
    ]
   }
  ]
