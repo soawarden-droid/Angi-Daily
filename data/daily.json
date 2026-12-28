@@ -1,42 +1,41 @@
 {
- "date": "2026-12-27",
- "label": "Latest daily reading edition · 27 Dec 2026",
+ "date": "2026-12-28",
+ "label": "Latest daily reading edition · 28 Dec 2026",
  "items": [
   {
-   "id": "science-the-clock-that-remembered-the-song",
+   "id": "science-the-drop-that-walks-without-being-touched",
    "category": "Science",
-   "title": "The Clock That Remembered the Song",
-   "subtitle": "New research · Nature, 23 Dec 2026",
-   "summary": "A young bird remembers a song with the same brain clock it later sings with.",
+   "title": "The Drop That Walks Without Being Touched",
+   "subtitle": "New research · Communications Physics, 23 Dec 2026",
+   "summary": "Electricity can guide a tiny drop across an oily surface, and now scientists can calculate its road.",
    "minutes": 3,
-   "note": "Angi, some songs we carry are not stored like paper; they live in the same place that later finds the courage to sing them.",
+   "note": "Angi, even a drop of water moves best when nothing rough holds it back; some days, being gentle is the strongest way to move.",
    "body": [
-    "A young zebra finch is a small songbird. It learns to sing by listening. An older bird, its tutor — its teacher — sings first. The young bird listens, remembers, and practises for weeks. In the end, its song is almost the same as the tutor's. The sounds, their order, and even the speed are the same, exact to a millisecond — a tiny piece of a second.",
-    "For many years, scientists asked a quiet question: where in the brain is the memory of the tutor's song kept? And how does the brain remember the timing — the exact spaces between the sounds?",
-    "One part of the bird's brain is called HVC. Scientists already knew HVC works like a clock when the bird sings. Brain cells in HVC fire one after another, in a precise order, like steps on a staircase. When scientists cooled HVC a little while a bird was singing, the song became slower, like a tape recorder playing slowly.",
-    "Now a team at MIT, led by Michale Fee, with Andrew Bahle as first author, tried the opposite moment. They cooled HVC not while the young bird sang, but while it listened to its tutor. Then they let the bird practise normally, with no cooling.",
-    "The result was beautiful. The young birds learned the tutor's sounds well. But they sang faster than the tutor. And the more HVC had been cooled during listening, the faster the bird's own song became later. Think of an old tape recorder: if you slow the machine while you record, then play the tape at normal speed, the song comes out fast. The same clock that times the singing also times the memory while listening.",
-    "Benefit: a new, clear idea about memory. A memory is not always a picture stored in one place. Sometimes memory is a path in the brain, built while we listen. Later, the brain walks the same path again to act. Remembering and doing can share the same road.",
-    "NOT benefit: this study is about zebra finches, birds made by nature for exact song learning. It is not a study of human memory. It gives no test and no treatment for any human illness. The exact way the memory is built is still an idea the team suspects, not a finished proof. Other brain areas probably remember which sound came at each moment.",
-    "Use it simply: when you learn something with timing — a song, a poem, or a new language — listen slowly and carefully first. The listening itself is building the road. Then practise in small pieces, again and again. Today, listen to one short song or poem two times, only listening, before you try to repeat it."
+    "Put a drop of water on a dry table. It sits there. To move it, you must touch it, tilt the table, or blow on it. Now imagine a special surface covered with tiny pillars — posts too tiny to see clearly — and filled with thin oil. A drop rests on this oily surface and slides very easily, almost without sticking. Scientists call it a lubricant-infused surface: lubricant is a slippery liquid like oil, and infused means filled into the surface.",
+    "Such surfaces could help where tiny drops must go to exact places: making medicines, printing small things, or testing blood in a lab on a chip. But a drop on oil does not always sit the same way. Sometimes it floats; sometimes it sinks a little between the pillars. Each way changes how hard it is to move, so engineers often had to guess, try, fail, and try again.",
+    "A team led by Geng Wang, Kai Li, Kai Luo and co-workers, in China and Britain, built a careful computer model of this small world — drop, oil, air, and pillars together. Then they added an electric field: an invisible push that acts on a drop without touching it.",
+    "With the model and mathematics, they wrote formulas — rules for calculating — for two forces: the electric force pulling the drop forward, and drag, the force holding it back, like water holding a swimmer. The model predicts the movement well, even moving back and forth in rhythm and travelling far, step by planned step. The drop walks untouched, and its walk can now be calculated before the road is built.",
+    "Benefit: control without guessing. Knowing the push needed and the drag slowing the drop lets engineers design machines that move drops on purpose: the right drop, place, and time. Medicines, inks, paints, and illness tests are drops that must arrive in the right amount. Better control may mean cleaner printing, less wasted medicine, and cheaper tests.",
+    "NOT benefit: this is a model tested in computer simulations — computer copies of the real thing — not a machine you can buy. It does not move drops on an ordinary table, only on this special oily surface. Real drops can be dirty or mixed in ways a clean model is not, and an electric field needs equipment and power. Predicting the movement is the first step, not the last.",
+    "Use it simply: watch drops with new eyes. On a waxed car or lotus leaf they roll, held weakly; on rough glass they stick. The surface decides the journey as much as the drop. Today, tilt a drop on a smooth plate and one on rough cloth; see which walks first."
    ]
   },
   {
-   "id": "medical-the-heart-that-learned-to-work-alone-again",
+   "id": "medical-every-breath-is-a-message",
    "category": "Medical",
-   "title": "The Heart That Learned to Work Alone Again",
-   "subtitle": "New research · Circulation, Dec 2026",
-   "summary": "For some patients, a heart pump is not for life; the heart can recover, and the pump can go. Education, not medical advice.",
+   "title": "Every Breath Is a Message",
+   "subtitle": "New research · Nature Cell Biology, 11 Dec 2026",
+   "summary": "The thin cells of the lung feel each breath's stretch and pass the feeling to their neighbours. Education, not medical advice.",
    "minutes": 3,
-   "note": "Angi, sometimes help is not forever; sometimes help is a quiet hand that stays only until your own heart remembers its strength.",
+   "note": "Angi, we do not notice most of our breaths, yet each one is quietly telling the body: I am still here, keep going.",
    "body": [
-    "The heart is a muscle pump. It pushes blood to the whole body, day and night, without rest. In heart failure, the heart becomes too weak to pump enough blood. The person feels tired and short of breath, even with small work.",
-    "For some people with very weak hearts, doctors place a small mechanical pump inside the body. Its name is LVAD. The pump helps the left side of the heart push blood. For many years, this pump was seen as a road with only two ends: stay on the pump until a donor heart comes for transplant — an operation that replaces a sick heart with a healthy one — or stay on the pump for the rest of life.",
-    "But a new study asks a third question: what if the heart itself gets stronger while the pump helps it? The pump takes away some of the heart's hard work. With rest, and with medicines, some hearts can recover — get stronger again. Then doctors can slowly take the pump away. This is called weaning.",
-    "Researchers gathered data from 603 patients at 60 places around the world, from 2000 to 2025. These patients had lived with the pump and medicines for about one and a half years, and then the pump was removed because their hearts had recovered enough. One year after removal, 91 out of every 100 patients were alive. After five years, 71 out of 100 were alive without a transplant or another pump. After ten years, 58 out of 100 were still alive without a transplant or a new pump.",
-    "Benefit: hope with numbers behind it. A heart pump does not always mean for life. For some patients, it can be a bridge to recovery — a bridge back to their own heart. Donor hearts are rare, so if some patients recover with their own heart, more donor hearts remain for those who truly need them.",
-    "NOT benefit: education, not medical advice. This does not happen for everyone. Weaning is still rare, in less than 2 out of every 100 pump patients. These 603 patients were chosen because their hearts had already shown recovery. The study looked back at past patients; it was not a test where doctors chose patients by chance. Only a person's own heart doctor can say what is right for them.",
-    "Use it simply: take heart medicines exactly as the doctor says — medicines are part of recovery, not a small extra. Know the warning signs: breathlessness that grows worse, waking at night short of breath, fast weight gain in a few days, swelling in the legs, or chest pain. Chest pain or very hard breathing needs emergency help at once."
+    "The lungs are two soft, spongy organs in the chest. Air travels down the windpipe, through branching tubes, into millions of tiny air sacs called alveoli, each wrapped in tiny blood vessels. There, oxygen — the part of air the body needs to live — enters the blood, and carbon dioxide, the waste gas, leaves. Every breath stretches the sacs a little, then lets them relax, thousands of times a day.",
+    "Breathing long looked like simple plumbing: air in, air out. A new study says it is also a message. The sac walls are lined with very thin, flat AT1 cells. A team led by Chen Shen, Michael Morley and co-workers found AT1 cells feel each breath's stretch, like skin feels touch, and pass the feeling to neighbours: AT2 repair cells, support cells, and tiny blood-vessel cells.",
+    "In mice, the team gently blocked one lung's movement with a small clip, then removed it. Blood still flowed; only movement stopped. Many neighbour cells changed which genes they used — a gene is an instruction inside a cell — and some changes stayed after movement returned. Weakening stretch-sensing in AT1 cells alone caused similar changes, and blood-vessel cells entered a new, lasting state.",
+    "In human lung data, the AT1 stretch signal looked stronger than normal in COPD, a long-term disease that makes breathing hard, and weaker in idiopathic pulmonary fibrosis, where the lung scars and stiffens. Opposite directions in two diseases.",
+    "Benefit: a new way to understand lung health. Clean air and blood are not the whole story; breathing movement itself helps organise the cells, breath after breath — stay in your place, keep your shape, remember your job. One day this may help doctors read lung disease earlier or protect the message, not only the airways. That day is not today, but the map is clearer.",
+    "NOT benefit: education, not medical advice. The movement experiments were in mice. The human data shows a link, not proof that stretch signals cause COPD or fibrosis. There is no new medicine, breathing-exercise cure, or test to ask for today, and deep breathing does not fix lung disease. People with lung illness should follow their doctor, not a headline.",
+    "Use it simply: move a little daily, as you are able — walking is enough. Avoid cigarette and vape smoke and heavy dust where you can; let fresh air into rooms. Take a long cough, wheezing, or growing breathlessness seriously and see a doctor early. Breathlessness at rest, blue or grey lips, chest pain, coughing blood, or being unable to speak a full sentence needs urgent care."
    ]
   }
  ]
