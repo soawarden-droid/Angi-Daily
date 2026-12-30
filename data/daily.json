@@ -1,41 +1,41 @@
 {
- "date": "2026-12-29",
- "label": "Latest daily reading edition · 29 Dec 2026",
+ "date": "2026-12-30",
+ "label": "Latest daily reading edition · 30 Dec 2026",
  "items": [
   {
-   "id": "science-the-link-life-uses-made-without-life",
+   "id": "science-four-teeth-two-lost-peoples",
    "category": "Science",
-   "title": "The Link Life Uses, Made Without Life",
-   "subtitle": "New research · Nature, 2 Dec 2026",
-   "summary": "In dust from an asteroid, scientists found a tiny chemical link that every living cell uses — and no living thing made it.",
+   "title": "Four Teeth, Two Lost Peoples",
+   "subtitle": "New research · Nature, 25 Nov 2026",
+   "summary": "In warm caves in southern China, four ancient teeth say Denisovans lived there — beside another human kind we still cannot name.",
    "minutes": 3,
-   "note": "Angi, a drying pool on a silent rock made the link that now holds life's instructions; small things, given time, can carry something much bigger.",
+   "note": "Angi, even a single tooth can remember a whole people; nothing truly loved by time is ever fully lost.",
    "body": [
-    "Inside every living cell there is a small, strong link: carbon, oxygen, phosphorus, in a line. Scientists write it C–O–P. This link helps hold DNA together — DNA is the long instruction book inside cells. It also helps carry energy in ATP, the cell's fuel, and forms part of the thin skin around every cell.",
-    "For a long time, one question had no answer. Before life began, how did this link first form? Scientists could make it in laboratories with careful chemistry. But nobody had found it made by nature, without life, on Earth or in space.",
-    "Then came dust from Bennu, an asteroid — a rocky body travelling around the Sun. NASA's OSIRIS-REx spacecraft brought a little of its dust back to Earth. A team led by Yuta Hirakawa studied two tiny samples, each about 20 milligrams, less than a pinch of salt. They washed the powder with water, then hot water, and tested it with very sensitive machines.",
-    "They found two simple compounds called phosphoesters — molecules carrying that same C–O–P link. The amounts were tiny, but clean test samples with no Bennu dust showed nothing, so the compounds most likely came from Bennu itself. Long ago, the bigger rock Bennu broke from held liquid water. The water dissolved phosphate from the rocks, then slowly dried. As it dried, phosphate and simple alcohols were pressed close together, and the link formed. In the laboratory, drying phosphate and methanol in water made the same compound.",
-    "Benefit: a clearer story of beginnings. One of life's hardest first steps no longer needs a perfect laboratory. A salty pool that dries can do it. Similar pools may have existed on the young Earth, and asteroids like Bennu may have carried such compounds here long ago. Scientists also now know where to look next: other asteroid samples and drying places in space.",
-    "NOT benefit: this does not show life existed on Bennu. It shows the opposite — this link can form without life. It does not prove how life began on Earth; it is one piece, not the whole story. The amounts were extremely small, only two small samples were tested, and nobody watched the drying pool happen. It is the best explanation the team has, not a filmed fact.",
-    "Use it simply: watch drying with new eyes. When salty water dries on a plate, it leaves crystals behind. Drying does not only remove water — it pushes dissolved things together and can make new compounds. Today, let a spoon of salty water dry on a dark plate and look at the white patterns it leaves."
+    "Long ago, we were not alone. Other kinds of humans walked the Earth beside our ancestors. Two famous ones are the Neanderthals, who lived in cold Europe and west Asia, and the Denisovans, a mysterious group first found from a finger bone in a Siberian cave. A hominin is any member of the human family tree, living or extinct.",
+    "Now four small teeth have changed the map. In 2021, scientists found two teeth in Chuanshandong cave and two in Longchuandong cave, both in Guangxi, in warm southern China. The Longchuandong teeth are between about 104,500 and 42,600 years old. The Chuanshandong teeth are at least 100,800 years old.",
+    "Teeth alone cannot always tell who a person was. DNA — the instruction molecule in cells — usually breaks down in warm caves. So the team used paleoproteomics: reading ancient proteins, the tiny working molecules of the body, that survive inside hard tooth enamel. Even a few changed letters in a protein can act like a family signature.",
+    "The Longchuandong teeth carried the Denisovan signature, matching Denisovans from Siberia, Harbin, Penghu and Bianfu Cave. This is the first proof Denisovans reached the warm, green south — not only cold mountains and plateaus. The Chuanshandong teeth told a stranger story. Their proteins held very old signs, and they lacked the Denisovan signature. Scientists carefully call this person an unresolved archaic Homo: a human relative whose exact branch is not yet known.",
+    "Benefit: a truer picture of ourselves. Human history was not one straight road. It was a branching river, with many kinds of humans living, meeting and disappearing. It also shows a new tool works: when DNA is gone, proteins in teeth can still speak, opening warm places that were silent before.",
+    "NOT benefit: four teeth are very little. Only three gave protein data, and only about 15 percent of each protein was recovered. The dates are wide ranges, not exact years. The Chuanshandong person is not a proven new species. Scientists need more fossils before they can name this lineage or say how it was related to us.",
+    "Use it simply: when you hear a simple story about human origins, ask one kind question — what is the evidence, and how much of it is there? Today, look at your own teeth in a mirror and remember they are the hardest, longest-lasting part of you."
    ]
   },
   {
-   "id": "medical-the-quiet-check-that-helped-breathing",
+   "id": "medical-the-guards-who-travel-from-gut-to-lung",
    "category": "Medical",
-   "title": "The Quiet Check That Helped Breathing",
-   "subtitle": "New research · British Journal of General Practice, 11 Dec 2026",
-   "summary": "Two calm talks with a pharmacist helped people with asthma and COPD control their breathing better. Education, not medical advice.",
+   "title": "The Guards Who Travel From Gut to Lung",
+   "subtitle": "New research · Cellular & Molecular Immunology, 21 Dec 2026",
+   "summary": "When allergic asthma calls, guard cells trained in the colon travel to the lung — and the gut feels their absence. Education, not medical advice.",
    "minutes": 3,
-   "note": "Angi, sometimes care is not a new medicine; it is one person beside you, watching how you breathe, and quietly saying: like this, slower.",
+   "note": "Angi, the body is one house; when one room calls for help, another room quietly sends its guards.",
    "body": [
-    "Your lungs take in air through branching tubes, like an upside-down tree. In asthma, these tubes become sensitive and can narrow suddenly, making breathing hard and wheezy. In COPD — a long-term lung illness — the tubes and tiny air sacs are slowly damaged, so breathing stays difficult every day.",
-    "For both illnesses, daily inhaler medicines matter. An inhaler is a small device that sends medicine into the lungs as you breathe in. But using one well is not automatic. Angle, breath speed, and remembering every dose change how much medicine reaches the lungs. Many people waste much of it, and nobody watches and corrects them.",
-    "Researchers asked: can the pharmacist — the medicine expert in the local pharmacy — help? They ran a randomised controlled trial across 100 community pharmacies in Sicily, Italy. Randomised means people joined groups by chance, like drawing lots, so the groups start fair. In total, 835 adults with asthma or COPD took part.",
-    "One group received usual care. The other had two pharmacist-led medicines use reviews: one at the start, one six months later. A review is a calm, structured talk: How do you use each medicine? Show me your inhaler technique. What troubles you? What do you forget? After one year, disease control — symptoms kept quiet and steady — rose by 6.3 percentage points in the pharmacist group and fell by 1.4 in the usual-care group. The reviews also likely saved money, though that part was less certain.",
-    "Benefit: a small, human thing worked — being watched, listened to, and corrected gently, twice in a year. No new drug, no new machine, just expert eyes on a daily habit. Pharmacists are also near: the pharmacy is often the health door people pass most. Checking inhaler technique there can help people earlier, before small problems become hospital visits.",
-    "NOT benefit: education, not medical advice. The improvement was real but not huge — about 6 percentage points, not a cure. Asthma and COPD were not healed. The study was in Sicily, so other places may differ, and the money saving was an estimate. A review helps only if the person can get and afford the right medicines. It does not replace a doctor.",
-    "Use it simply: if you or someone near you uses an inhaler, ask a pharmacist or nurse to watch the technique once. Keep a simple list of every medicine, dose, and time, and bring it to pharmacy and clinic visits. Needing a rescue inhaler more often, waking at night coughing, or breathlessness growing day by day needs a doctor soon. Blue lips, chest pain, coughing blood, or a rescue inhaler that no longer helps needs urgent care."
+    "The lungs and the gut seem far apart. One breathes air. One digests food. But both are lined with a soft, wet skin called mucosa, and both meet the outside world every day. This study shows their guards can travel between them.",
+    "The guards are IgA plasma cells. A plasma cell is an immune cell that makes antibodies — small proteins that tag germs for removal. IgA is the antibody type that guards wet surfaces like the gut and airways. Many IgA plasma cells are trained in the colon, the large intestine, where they learn to watch gut bacteria.",
+    "Researchers studied people with type 2 asthma — asthma driven by allergic inflammation, the immune system's over-reaction to harmless things like pollen or dust — and allergic mice. They found more IgA plasma cells travelling in the blood. In the mice, they could track the cells: allergic airway inflammation called colonic IgA plasma cells out of the colon and into the lung.",
+    "In the lung, the arriving cells helped. They calmed a harsh kind of airway swelling. But the colon paid a price. With fewer guards at home, it watched its bacteria less well and became more open to gut inflammation. Signal molecules helped direct the journey. The team calls this a mucosal immune trade-off: protection gained in the lung, protection lost in the gut.",
+    "Benefit: understanding. Asthma may not be only a lung disease, and gut trouble beside asthma may not be a coincidence. The two organs share one guard system. One day, doctors might guide these travelling cells, or protect the gut while calming the lung. That is a research road, not a treatment today.",
+    "NOT benefit: education, not medical advice. The travelling itself was proven mainly in mice. In people, the study saw more IgA plasma cells in the blood, which fits the story but does not film the journey. Mouse bodies are not human bodies. This does not give a new treatment, and nobody should change inhalers or medicines because of this study.",
+    "Use it simply: if breathing trouble and gut trouble come together often, tell the doctor about both, not only one. Keep taking prescribed asthma medicine as directed, and note what triggers wheezing — dust, smoke, cold air. Wheezing that does not ease with a rescue inhaler, blue lips, hard breathing at rest, or coughing blood needs urgent care."
    ]
   }
  ]
