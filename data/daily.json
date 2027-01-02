@@ -1,115 +1,109 @@
 {
- "date": "2027-01-01",
- "label": "Latest daily reading edition · 1 Jan 2027",
+ "date": "2027-01-02",
+ "label": "Latest daily reading edition · 2 Jan 2027",
  "items": [
   {
-   "id": "science-universe-milestone-day-2-how-big-is-everything",
+   "id": "science-universe-milestone-day-3-light-is-a-time-machine",
    "category": "Science",
-   "title": "How big is everything?",
-   "subtitle": "Universe Milestone · Day 2 of 60",
-   "summary": "Climb the ladder of size, step by step, from your own room to the edge of everything we can see.",
+   "title": "Light is a time machine",
+   "subtitle": "Universe Milestone · Day 3 of 60",
+   "summary": "Every look into the sky is a look into the past — light carries old news, and telescopes are time machines.",
    "body": [
-    "Yesterday we learned the universe is everything, about 13.8 billion years old, and the part we can see is about 93 billion light-years across. Today we climb the ladder of size, one step at a time, from your own room to the edge of seeing. A ladder is kind to the mind. Nobody can jump from a chair to a galaxy in one thought. But step by step, even a small child can climb very far.",
-    "Start with you. A person is under two metres tall. A room is a few metres wide. A city can be tens of kilometres across. A kilometre is a thousand metres. Already the numbers grow, but they still feel human. Then comes Earth itself: about 12,742 kilometres from one side to the other. If Earth were shrunk to the size of a marble, a person would be far smaller than a grain of dust on it. And yet this marble holds every ocean, every mountain, every life we know.",
-    "Next step: the distance to the Moon is about 384,000 kilometres. Light, the fastest thing there is, needs a little more than one second to cross it. The Sun is much farther: about 150 million kilometres away. Astronomers call that distance one astronomical unit — a measuring stick for our neighbourhood. Sunlight needs about eight minutes to reach us. So when you feel warm sunlight on your face, you are feeling light that left the Sun eight minutes ago. Even sunshine is a message from the past.",
-    "Our solar system — the Sun and everything that travels around it — is wider still. The far planets are tens of astronomical units away, and beyond them lies a cold crowd of icy bodies. But the nearest star after the Sun, Proxima Centauri, is about 4.24 light-years away. Remember: a light-year is distance, not time — how far light travels in one year, about 9.46 trillion kilometres. Our fastest spacecraft would need tens of thousands of years to reach even that nearest star. The space between stars is mostly emptiness, and the emptiness is enormous.",
-    "Now the great step. Our galaxy, the Milky Way, is a turning city of stars about 100,000 light-years across, holding roughly 100 to 400 billion stars. A galaxy is a huge family of stars, gas, and dust held together by gravity — gravity is the pull that masses have on each other. Our Sun is one ordinary star, far from the centre, going around the galaxy once in about 230 million years. Dinosaurs lived and vanished in less than one such galactic year. When you look at the pale band of the Milky Way on a dark night, you are looking along the flat disc of our own star city, from inside it.",
-    "Galaxies also live in families. The Milky Way and Andromeda, our large neighbour about 2.5 million light-years away, belong to the Local Group: more than 80 known galaxies spread across about 10 million light-years. Groups gather into larger crowds, and crowds into superclusters — the largest structures of galaxies. In 2014, astronomers mapped our own supercluster and named it Laniakea, a Hawaiian word meaning immense heaven. It stretches about 520 million light-years across and holds around 100,000 galaxies, all slowly flowing like rivers toward a common gravitational basin.",
-    "Above even that, galaxies string into filaments — long threads — and sheets, around vast dark voids, like a cosmic web. And the whole part we can see, the observable universe, is about 93 billion light-years across. To feel that number, shrink the Milky Way to a dinner plate. Then the observable universe becomes a sphere about 240 kilometres across. A plate, inside a world wider than a day's journey. That is our address: a person, on a marble, around one star, in one galaxy, in one group, in one immense heaven, inside a web we can only partly see.",
-    "Here is the honest limit. These sizes are measured, not guessed, but the largest ones carry uncertainty — scientists say about, and they mean it honestly. And beyond the observable universe, we cannot see at all. The whole universe may be far larger, perhaps endless. Day 2 sentence to keep: everything has an address, and ours is small in size but rich in wonder. Tomorrow we ask how light itself becomes a time machine.",
-    "Try it tonight: hold your thumb at arm's length toward the sky. Your thumbnail covers a tiny patch of sky. Behind that patch, in the deepest photos telescopes have taken, lie thousands of galaxies. One thumbnail, thousands of star cities. Then lower your hand, and remember: the hand, the eye, and the question are all part of the same universe you were measuring.",
-    "Words in simple meaning: astronomical unit — the Earth-Sun distance, used as a measuring stick. light-year — the distance light travels in one year. galaxy — a huge family of stars, gas and dust held by gravity. gravity — the pull that masses have on each other. supercluster — a very large crowd of galaxy groups. observable universe — the part of the universe we can in principle see.",
-    "Sources: NASA Solar System and Milky Way overviews; ESA Planck mission, universe age and size; Tully et al. 2014, Nature — the Laniakea supercluster; OpenStax Astronomy."
+    "Yesterday we climbed the ladder of size, from a room to the observable universe, about 93 billion light-years across. Today comes the idea that changes how the whole sky feels: light is a time machine. Not a machine you can ride. A machine you look through. Every time you look at anything, you are seeing the past. The only question is how far into the past you are seeing — a tiny fraction of a second, or billions of years.",
+    "Light is the fastest thing we know. In empty space it travels at about 299,792 kilometres every second — fast enough to circle Earth about seven and a half times in one second. Because it is so fast, we feel that seeing is instant. Across a room, light needs almost no time at all. But fast is not the same as instant. Light still needs time to travel, and when distances become enormous, that travel time becomes enormous too. Distance and time are tied together by light.",
+    "Start close. The Moon is about 384,000 kilometres away. Its light needs about 1.3 seconds to reach your eyes. So the Moon you see is the Moon of 1.3 seconds ago. If something flashed on the Moon right now, you would not know for 1.3 seconds. The Sun is farther: its light needs about eight minutes and twenty seconds. The warm sunlight on your face left the Sun more than eight minutes ago. In a strange, true sense, you never see the Sun as it is now. You see it as it was when its light set out on the journey.",
+    "Now step to the stars. Proxima Centauri, the nearest star after the Sun, is about 4.24 light-years away. A light-year is a distance: how far light travels in one year. So Proxima's light left it more than four years ago. The bright star Betelgeuse is roughly 640 light-years away, so we see it as it was about 640 years ago, long before telescopes existed. And the Andromeda galaxy, our large neighbour, is about 2.5 million light-years away. The light entering your eye from Andromeda tonight began its journey before our own species, Homo sapiens, existed. You are looking at ancient light with young eyes.",
+    "Astronomers have a name for this: lookback time. It simply means how long the light has been travelling before it reaches us. A telescope is powerful not only because it makes faint things brighter, but because it collects old light. The James Webb Space Telescope sees light that left distant galaxies more than 13 billion years ago. That means we see those galaxies as they were only a few hundred million years after the beginning of the universe, about 13.8 billion years ago. No history book can do this. A telescope does not read about the young universe. It receives its actual light.",
+    "There is one more twist, and it is beautiful. While light from a far galaxy travels, the universe itself expands — space stretches. Stretching space stretches the light travelling through it, making its waves longer. Visible light becomes infrared light, which our eyes cannot see but Webb's instruments can. This stretching is called redshift, because red light has longer waves than blue light, and the light is shifted toward and beyond the red. So the oldest light arrives changed: stretched by the journey, carrying the story of expanding space inside it.",
+    "This also means a deep telescope photo is a history book in one picture. In a single image of a tiny patch of sky, nearby galaxies appear as they were hundreds of millions of years ago, while the faintest, reddest smudges appear as they were more than 13 billion years ago. Many ages, one photograph. Scientists line galaxies up by lookback time and watch, across billions of years, how galaxies grew from small and messy to large and ordered. No other science can watch its own past so directly. Astronomy can, because light remembers the road.",
+    "Here is the honest limit. We cannot see the universe as it is now, anywhere far away. We cannot see the future at all. And we cannot see all the way to the very beginning with ordinary light: for roughly the first 380,000 years, the universe was a hot, glowing fog that light could not travel freely through. The oldest free light we receive comes from just after that fog cleared. Before that, other messengers must speak, and we will meet them later on this road. Tomorrow we learn to read the night sky itself: the map above our heads.",
+    "Try it tonight: look at the Moon, if it is up, and count slowly: one. In about that time, its light crossed the space between you. Then find a bright star and remember its light may be older than your grandparents, or older than empires. You did nothing but open your eyes, and the past arrived. Day 3 sentence to keep: to look far away is to look long ago, and the night sky is the oldest story still being told.",
+    "Words in simple meaning: light-year — the distance light travels in one year. lookback time — how long light travelled before reaching us. infrared light — light with waves longer than red, invisible to our eyes. redshift — light stretched to longer waves by expanding space. galaxy — a huge family of stars, gas and dust held by gravity.",
+    "Sources: NASA Science, How Can Webb Study the Early Universe?; OpenStax Astronomy, light and telescopes chapters; ESA Webb mission overview."
    ],
-   "note": "Angi — our address is small on the ladder of everything, but the heart that climbs it is not small at all.",
+   "note": "Angi — when you look at a star, old light has travelled all that way just to meet your eyes tonight.",
    "minutes": 8,
    "terms": [
-    [
-     "astronomical unit",
-     "the Earth-Sun distance, used as a measuring stick."
-    ],
     [
      "light-year",
      "the distance light travels in one year."
     ],
     [
+     "lookback time",
+     "how long light travelled before reaching us."
+    ],
+    [
+     "infrared light",
+     "light with waves longer than red, invisible to our eyes."
+    ],
+    [
+     "redshift",
+     "light stretched to longer waves by expanding space."
+    ],
+    [
      "galaxy",
      "a huge family of stars, gas and dust held by gravity."
-    ],
-    [
-     "gravity",
-     "the pull that masses have on each other."
-    ],
-    [
-     "supercluster",
-     "a very large crowd of galaxy groups."
-    ],
-    [
-     "observable universe",
-     "the part of the universe we can in principle see."
     ]
    ],
-   "visual": "You → Earth → Sun → Milky Way → Local Group → Laniakea → 93 billion light-years",
+   "visual": "Moon 1.3 seconds ago → Sun 8 minutes ago → Andromeda 2.5 million years ago → Webb 13 billion years ago",
    "sources": [
-    "NASA Solar System and Milky Way overviews",
-    "ESA Planck mission, universe age and size",
-    "Tully et al. 2014, Nature — the Laniakea supercluster",
-    "OpenStax Astronomy"
+    "NASA Science, How Can Webb Study the Early Universe?",
+    "OpenStax Astronomy, light and telescopes chapters",
+    "ESA Webb mission overview"
    ]
   },
   {
-   "id": "medical-brain-milestone-day-2-you-are-not-your-brain-alone",
+   "id": "medical-brain-milestone-day-3-the-skull-a-living-helmet",
    "category": "Medical",
-   "title": "You are not your brain alone",
-   "subtitle": "Brain Milestone · Day 2 of 62",
-   "summary": "You are not a brain alone — you are a living conversation between brain, heart, gut, lungs and skin.",
+   "title": "The skull: a living helmet",
+   "subtitle": "Brain Milestone · Day 3 of 62",
+   "summary": "Your skull is not one bone but a living helmet of many bones, with soft wrapping and fluid guarding the brain inside.",
    "body": [
-    "Yesterday we met the brain: a soft organ inside the skull, building your world from signals. Today comes a gentle shock. You are not your brain alone. If we could lift the brain out and keep it alive in a warm jar, it would not be you. It would have no eyes to see with, no ears, no skin, no stomach, no heart beating under it, no hands to touch the world. A brain without a body is like a captain without a ship, a sea, or a crew. The captain matters. But the journey is made together.",
-    "Think of a two-year-old again. She does not learn the world from thinking alone. She learns by crawling, falling, tasting, holding, crying, and being held. Her body is her first school. Every step sends news upward: the floor is hard, the cup is heavy, this face is kind, that sound is too loud. Long before she has words, her body is teaching her brain what the world is. This is true for all of us, all our lives. We never stop being bodies that learn.",
-    "Scientists have a hard word for one part of this: interoception. It simply means sensing the inside of your own body. Your brain is always listening inward. Is the heart beating fast or slow? Is the breath deep or shallow? Is the stomach empty, full, or uneasy? Is the body too hot, too cold, thirsty, tired, in pain? Most of this listening happens quietly, below awareness — awareness means noticing something clearly. You only notice it when it becomes strong: hunger knocks, thirst calls, the heart pounds before a hard moment.",
-    "This inner listening is not small. It shapes feelings. When the body is hungry, the world can look darker and patience becomes thin. When the body is rested and warm, the same world can look softer. A fast heartbeat can be read by the brain as fear, or as excitement, depending on the place and the story around it. So a feeling is not made by the brain alone, and not by the body alone. It is made between them, like a song made between a singer and an instrument.",
-    "The gut — the stomach and intestines, the long tube that digests food — talks to the brain all day. It has its own large network of nerve cells, sometimes called a second brain, though it does not think thoughts like the head brain does. Nerves, especially a long wandering nerve called the vagus nerve, carry messages both ways: gut to brain, brain to gut. Hormones — chemical messengers carried in the blood — also carry news. This two-way road is called the gut-brain axis. Axis simply means a connecting line between two things. When you feel butterflies before speaking, that is this road at work. The thought began in the head, the flutter answered in the belly, and then the belly's news changed the thought again.",
-    "The heart talks too. Each heartbeat sends signals upward, and the brain adjusts the next beat. The lungs talk with every breath. The skin talks with touch, warmth, and pain. Muscles talk when they stretch and tire. Even the immune system — the body's guard system against germs — sends chemical news that can make you feel sleepy and quiet when you are ill. That tired, withdrawn feeling during sickness is not weakness. It is the body and brain agreeing: rest now, heal now.",
-    "Here is the honest limit. It is easy to say the body decides everything, or the brain decides everything. Both are too simple. The brain can calm the body with slow breathing. The body can pull the brain toward fear with pain or hunger. Neither one is the sole king. And scientists still do not fully know how all these signals become one single feeling of being a self. That question stays open, and we will walk toward it slowly, day by day, on this road.",
-    "So Day 2 gives us a truer picture: you are a living conversation. Brain, heart, gut, lungs, skin, muscles, and the world around you are speaking to each other every second, and the person you feel yourself to be rises from that conversation. Tomorrow we look at the house of the brain itself: the skull, a living helmet that protects and grows.",
-    "Try it now: sit quietly and feel three things without moving. Feel your breath moving. Feel your heartbeat, or the pulse in your fingers. Feel where your body touches the chair or the floor. You just listened to the conversation that is you. It was happening before you noticed it, and it will continue after you stop. That quiet listening is a skill, and it can grow kinder with practice.",
-    "Words in simple meaning: interoception — sensing the inside of your own body. awareness — noticing something clearly. gut — the stomach and intestines, where food is digested. vagus nerve — a long nerve carrying messages between brain and body. hormone — a chemical messenger carried in the blood. immune system — the body's guard system against germs.",
-    "Sources: NIH NINDS Brain Basics; OpenStax Anatomy & Physiology, nervous system chapters; Interoception and gut-brain communication, Current Biology (2024); NIH NIDDK Gut Feelings workshop summary (2024)."
+    "Yesterday we learned that you are not your brain alone. You are a living conversation of brain and body. Today we look at the house where the brain lives: the skull. Put your hand gently on your head. Under the hair and skin, you feel something hard and round. That hard round house is not one single bone. It is a helmet made of many bones, and unlike a helmet made in a factory, it is alive. It grows, it heals, and it changes with you from baby to old age.",
+    "The whole skull has 22 bones. Eight of them form the cranium — the braincase, the round dome that holds and protects the brain. The other fourteen form the face: the cheeks, the nose area, the upper jaw, and the lower jaw. The lower jaw is the only skull bone that moves freely, which is why you can chew and speak. All the others are locked together. Where two skull bones meet, the join is called a suture. A suture is a wavy, zigzag line, like the teeth of a zipper holding two pieces of cloth. That zigzag shape is strong. It spreads force instead of letting one straight crack run through.",
+    "Now think of a newborn baby. A baby's head must pass through a narrow birth canal, and then the brain inside must grow very fast in the first years of life. So a baby's skull bones are not yet locked tight. Between them are soft gaps covered by membrane. The soft spot on top of a baby's head is called a fontanelle — it simply means a little soft window between the bones. Because of these soft gaps, the head can change shape a little during birth, and the skull can expand as the brain grows. By about one and a half to two years, the main fontanelle closes, and the sutures slowly become firm. The helmet finishes building itself around the growing mind.",
+    "But bone alone is not the whole protection. Inside the skull, the brain is wrapped in three membranes called meninges. Membrane means a thin sheet of tissue. The outer layer, the dura mater, is tough like leather and lines the inside of the bone. The middle layer, the arachnoid mater, is fine and web-like; its name comes from the spider, because its tiny strands look like a web. The inner layer, the pia mater, is soft and close, hugging every fold of the brain like a fitted cloth. Three layers, three different jobs: tough, webbed, and close.",
+    "Between the middle and inner layers flows a clear fluid: cerebrospinal fluid. The name is long, but the meaning is simple — fluid around the brain and spinal cord. There is only about 150 millilitres of it, less than a small glass, and the body makes fresh fluid all day. This fluid does something beautiful. The brain is soft, almost like firm jelly, and it weighs about 1.3 kilograms. Floating in this fluid, its effective weight falls to only about 50 grams. The brain does not sit heavily on the bone. It floats, cushioned, so small bumps and shakes are softened before they reach it.",
+    "The skull is also not a closed ball. It has careful holes. At the bottom back is a large opening, the foramen magnum, where the brain continues down into the spinal cord. Smaller holes let nerves and blood vessels pass: nerves for seeing, hearing, smelling, and moving the face, and vessels carrying blood in and out. So the helmet is strong, but it is not sealed away from the body. Yesterday's conversation passes through these doors every second. Protection and connection, together — that is the design.",
+    "And the bone itself is living tissue. It has blood vessels. It has cells that build bone and cells that remove old bone, quietly remodelling it through life. If it cracks, it can heal. Even the shape of your face is slowly rewritten over the years. When scientists study ancient skulls, they are reading this living record: age, growth, injury, and sometimes disease, written in bone. A stone helmet tells nothing. A living helmet tells a story.",
+    "Here is the honest limit. The skull protects, but it does not make the brain untouchable. In a hard fall or a sudden stop, the head may stop while the soft brain inside keeps moving for a moment and strikes the inner bone. That is one reason a concussion — a shaking injury of the brain — can happen even when the skull is not broken. The helmet is wonderful, but it is not magic. It asks for our care: helmets on bicycles, seatbelts in cars, and respect for falls. Tomorrow we open the house in our mind and meet the three big parts inside it.",
+    "Try it now: with your fingertips, gently feel the top and sides of your head. Feel the hard dome. Then open and close your jaw slowly, and feel the one moving bone. Then rest your hand still and imagine what you cannot feel: three soft layers and a clear floating sea, holding your thoughts. Day 3 sentence to keep: your brain does not live in a box. It lives in a living helmet that grew with you, and still guards you quietly.",
+    "Words in simple meaning: cranium — the round braincase that holds the brain. suture — the wavy join where two skull bones meet. fontanelle — the soft gap between a baby's skull bones. meninges — the three membranes wrapping the brain. cerebrospinal fluid — the clear fluid the brain floats in. concussion — a shaking injury of the brain.",
+    "Sources: OpenStax Anatomy & Physiology, skull and meninges chapters; NIH NINDS Brain Basics; Human Anatomy (Lange et al.), Support and Protection of the Brain, LibreTexts."
    ],
-   "note": "Angi — you are not one lonely thought; you are a whole living conversation, and every part of you deserves listening.",
+   "note": "Angi — even your bones were built to guard the soft place where your thoughts live.",
    "minutes": 8,
    "terms": [
     [
-     "interoception",
-     "sensing the inside of your own body."
+     "cranium",
+     "the round braincase that holds the brain."
     ],
     [
-     "awareness",
-     "noticing something clearly."
+     "suture",
+     "the wavy join where two skull bones meet."
     ],
     [
-     "gut",
-     "the stomach and intestines, where food is digested."
+     "fontanelle",
+     "the soft gap between a baby's skull bones."
     ],
     [
-     "vagus nerve",
-     "a long nerve carrying messages between brain and body."
+     "meninges",
+     "the three membranes wrapping the brain."
     ],
     [
-     "hormone",
-     "a chemical messenger carried in the blood."
+     "cerebrospinal fluid",
+     "the clear fluid the brain floats in."
     ],
     [
-     "immune system",
-     "the body's guard system against germs."
+     "concussion",
+     "a shaking injury of the brain."
     ]
    ],
-   "visual": "Brain ⇄ heart ⇄ gut ⇄ lungs ⇄ skin — one conversation",
+   "visual": "Scalp → skull → dura → arachnoid → fluid → pia → brain",
    "sources": [
+    "OpenStax Anatomy & Physiology, skull and meninges chapters",
     "NIH NINDS Brain Basics",
-    "OpenStax Anatomy & Physiology, nervous system chapters",
-    "Interoception and gut-brain communication, Current Biology (2024)",
-    "NIH NIDDK Gut Feelings workshop summary (2024)"
+    "Human Anatomy (Lange et al.), Support and Protection of the Brain, LibreTexts"
    ]
   }
  ]
